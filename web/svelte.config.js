@@ -2,6 +2,8 @@ import adapterAuto from '@sveltejs/adapter-auto';
 import adapterStatic from '@sveltejs/adapter-static';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 
+const isGhPages = process.env.GITHUB_PAGES === 'true';
+
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
 	// Consult https://kit.svelte.dev/docs/integrations#preprocessors
@@ -10,15 +12,18 @@ const config = {
 
 	kit: {
 		// Use static adapter for GitHub Pages deployment, auto adapter otherwise
-		adapter: process.env.GITHUB_PAGES
+		adapter: isGhPages
 			? adapterStatic({
 					pages: 'build',
 					assets: 'build',
-					fallback: 'index.html',
+					fallback: null,
 					precompress: false,
 					strict: false
 				})
-			: adapterAuto()
+			: adapterAuto(),
+		paths: {
+			base: isGhPages ? '/cv' : ''
+		}
 	}
 };
 
