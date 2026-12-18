@@ -8,94 +8,36 @@
 
 	const intro = [
 		`I'm a builder at heart.
-      Whether it's a global-scale trading platform or a fun little CLI tool to check website privacy,
-      I love creating software that's fast, accessible, secureâ€”and actually helps people.`,
+      Whether it's a local-first authoring studio for novelists, an automated M-Pesa Wi-Fi billing system,
+      or a zero-dependency streaming utility, I love creating software that's fast, accessible, private,
+      and actually helps people.`,
 
-		`I've been coding professionally for over a decade, but tinkering with tech for much longer than that.
-      I care deeply about clean code, thoughtful architecture, and empowering others to do their best work.
-      I've lead engineering teams across startups, scale-ups and large enterprises,
-      always with the same objective in mind: to deliver high-quality, scalable solutions that meet the needs of users and businesses alike.`,
+		`I'm a Computer Science graduate from Meru University of Science and Technology and an independent
+      full-stack and desktop developer based in Kenya. Over the past 3+ years, I've focused on writing clean code,
+      designing thoughtful systems, and shipping practical software. I've led student developer teams,
+      modernized small-scale workflows, and picked up top rankings at Computing Society hackathons—always
+      with the same goal: turning complex technical problems into simple, reliable tools.`,
 
-		`But what I really love, is the world of open source. I've published 100+
-      production grade tools/applications, and have contributed to many, many more.
-      On GitHub, I'm among one of the top developers world-wide, with 70k+ stars,
-      1 million+ lines of hand-written code, and 10 million+ Docker downloads.`,
+		`What I really love, though, is the world of open source. Across GitHub (@mwakidenis1) and npm (@mwakidenis),
+      I build and maintain public tools, web apps, and desktop utilities—logging over 1,700 contributions
+      in the past year alone. I care deeply about giving back to the JavaScript and TypeScript ecosystem
+      through new features, bug fixes, and well-documented repositories.`,
 
-		// `Recently, I was invited to join the GitHub Accelerator program.
-		// And have also won several awards and been featured in a few industry publications.`,
+		`In terms of tech stacks, I'm a full-stack developer by trade with a strong focus on modern TypeScript,
+      React, Next.js, and Node.js. I'm equally comfortable working with Python, C# (.NET 8), Rust (Tauri),
+      MySQL, Supabase, and edge deployments on Cloudflare Pages and Workers. I pick up new tools quickly,
+      which helps me choose the right stack for the job rather than forcing everything into one mold.`,
 
-		`In terms of tech stacks, I'm a full-stack developer by trade, with a focus on modern, scalable frontends.
-      But I'm very well versed in backend technologies too, and have a strong understanding of DevOps and cloud infrastructure.
-      I'm pretty quick to pick up new languages and techstacks, and love learning new things.
-      So I'm always in the position to objectively choose the best tools for the job, and to help others do the same.`,
+		`I enjoy wearing many hats: builder, systems thinker, open-source maintainer, and occasional technical writer.
+      Above all, I love collaborating with curious people to ship useful software—and leaving every codebase
+      a little cleaner than I found it.`,
 
-		`I enjoy wearing many hats: architect, engineer, mentor, product-thinker,
-      and occasional DevRel. But above all, I love working with kind,
-      curious people to build great thingsâ€”and leaving things better than I found them.`,
+		`A cause close to my heart is local-first, zero-telemetry software and user privacy.
+      I believe people should own their data and be able to run their tools without unnecessary cloud lock-in
+      or tracking—a principle that shapes projects like ibuku and the libraries I publish.`,
 
-		`A cause that is close to my heart, is data privacy and security.
-      I believe that everyone should have the right to control their own data,
-      and it's our responsibility as developers to help them do that.
-      This has been a theme in a lot of the services I've built.
-      `,
-
-		`In my spare time, I'm usually tinkering with my homelab, building fun little projects,
-      or failing at HackerRank challenges.
-      And away from the keyboard, I enjoy sports (I spent 10 years in the British Army reserves),
-      and I also love a good adventure!
-      After work, you'll usually find me in the pub with friends and colleagues,
-      chatting about the latest tech trends and sharing ideas.
-      `
-
-		// `KAARIA DENIS MWAKI is an accomplished Principal Engineer, and hands-on Engineering Manager
-		// specializing in front-end and full-stack development.
-		// With over a decade of development and leadership experience, Alicia has successfully delivered
-		// numerous scalable, high-quality solutions across a diverse range of industries.
-		// From fintech platforms facilitating over $1B in trading volume to e-commerce
-		// apps with millions of users, she consistently ensures impactful results.`,
-
-		// `Alicia is well versed in a variety of programming languages, frameworks and libraries
-		// (including Rust, Go, Node.js, Python, Java, Vue.js, Svelte, React, to name a few) and is continually
-		// staying up-to-date on the latest technologies.
-		// This puts her in the perfect position to advise on the best tools and technologies for any given project.`,
-
-		// `Alicia is also passionate about mentoring.
-		// She has a proven track record of helping developers grow their skills and
-		// take on more responsibilities, having led engineering upskilling initiatives
-		// for teams of up to 40 engineers, while delivering top-tier solutions for clients.`,
-
-		// `Outside of work, she's the maintainer of several high-profile open source projecrs, supporting millions of active users.
-		// Alicia is among the top 100 contributors on GitHub, and has crafted over 1 million lines of code.
-		// Her self-hosted applications have gained over 10 million downloads on Docker Hub, and have been featured in several industry publications.
-		// `,
-
-		// `A keen participant in the tech community, Alicia has written many guest articles, and has a strong following among the developer
-		// community, with 10k subscribers to her DEV.to blog, and many more across other platforms.
-		// As a regular attendee and occasional speaker at tech events and meetups, she is well known in the tech community.`,
-
-		// `Her contributions to open source and the technology community have been recognised with several awards and accolades.
-		// Including placing first on the Open UK Honors list, as well as gaining a spot on the prestigious GitHub Accelerator programe.
-		// Over the past few years she has won over large-scale international hackathons`,
-
-		// `Alicia is deeply committed to cybersecurity and data privacy, both for individuals
-		// and organizations. She actively participates in CTFs,
-		// and has responsibly disclosed several high-profile vulnerabilities earning bounties.
-		// Alicia has also developed several tools to help people take control of their data,
-		// including digital-defense.io, which sees 100k monthly users, and Awesome Privacy,
-		// the go-to resource for verified privacy-respecting software and services.
-		// Her work in self-hosting includes Dashy, with over 10 million Docker downloads,
-		// and Web Check, a security scanning tool used by thousands of companies worldwide,
-		// boasting 20k stars on GitHub. Through these efforts, Alicia continues to champion
-		// safer digital spaces and advocates for stronger data privacy rights.`,
-
-		// `Alicia is a strong advocate for diversity and inclusion in tech.
-		// She has led initiatives to mentor underrepresented groups, organized diversity-focused coding bootcamps,
-		// and champions inclusive hiring practices in her teams.`,
-
-		// `Away from the keyboard, Alicia is a keen sportswoman. After spending 10 years in the Army reserves,
-		// she still loves running, swimming and cycling, and and has completed several long-distance events for charity.
-		// Organising work socials, that can bring the whole team together for a bit of fun, is one of her favourite things to do.
-		// After work, you'll usually find her in the pub with friends and colleagues, chatting about the latest tech trends and sharing ideas.`,
+		`When I'm not shipping commits or refactoring a repo, you'll usually find me tinkering with Windows
+      networking quirks, writing about tech, or brainstorming the next open-source utility to build.`
 	];
 </script>
 
@@ -105,7 +47,7 @@
 
 <h1>Intro</h1>
 
-<h2>ðŸ‘‹ Hey! I'm Alicia</h2>
+<h2>👋 Hey! I'm Denis</h2>
 
 {#each intro as paragraph}
 	<p>{paragraph}</p>
