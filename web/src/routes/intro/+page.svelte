@@ -1,9 +1,10 @@
 ﻿<script>
+	import { base } from '$app/paths';
 	const navLinks = [
-		{ name: 'Experience', url: '/experience', icon: 'fa-briefcase' },
-		{ name: 'Achievements', url: '/achievements', icon: 'fa-star' },
-		{ name: 'Skills', url: '/skills', icon: 'fa-code' },
-		{ name: 'Contact', url: '/contact', icon: 'fa-paper-plane' }
+		{ name: 'Experience', url: base + '/experience', icon: 'fa-briefcase' },
+		{ name: 'Achievements', url: base + '/achievements', icon: 'fa-star' },
+		{ name: 'Skills', url: base + '/skills', icon: 'fa-code' },
+		{ name: 'Contact', url: base + '/contact', icon: 'fa-paper-plane' }
 	];
 
 	const intro = [
