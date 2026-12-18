@@ -1,0 +1,3 @@
+fix: remove duplicated license section in .github/README.md
+
+Removed duplicate license block (second © KAARIA DENIS MWAKI 2024 + MIT gist link + logo + thanks) that appeared after the Expand License details section. Kept single clean license summary, full MIT text under details, and one thanks footer line.

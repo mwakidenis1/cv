@@ -205,11 +205,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 </details>
 
-<!-- License + Copyright -->
 <p align="center">
-  <i>© <a href="https://mwakidenis.pages.dev">KAARIA DENIS MWAKI</a> 2024</i><br>
-  <i>Licensed under <a href="https://gist.github.com/mwakidenis1/143d2ee01ccc5c052a17">MIT</a></i><br>
-  <a href="https://github.com/mwakidenis1"><img src="logo.png" width="64" /></a><br>
   <sup>Thanks for visiting :)</sup>
 </p>
 
