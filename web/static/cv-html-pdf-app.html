@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaaria Denis Mwaki — CV</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .app-title {
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    color: #f8fafc;
+  }
+  .app-title em { color: #60a5fa; font-style: normal; font-weight: 400; }
+  .spacer { flex: 1; }
+  .stats {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .stats b { color: #f8fafc; }
+
+  .toolbar {
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .tab-group { display: flex; gap: 2px; border-bottom: 1px solid #334155; margin-bottom: -1px; }
+  .tab {
+    background: transparent;
+    border: 1px solid transparent;
+    border-bottom: none;
+    color: #94a3b8;
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+  }
+  .tab:hover { background: #334155; color: #f8fafc; }
+  .tab.active { background: #0f172a; color: #60a5fa; border-color: #334155 #334155 #0f172a; border-bottom: 2px solid #60a5fa; margin-bottom: -1px; }
+  .tab.active:hover { background: #0f172a; }
+
+  .action-group { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+  .btn {
+    background: #334155;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn:hover { background: #475569; }
+  .btn.primary { background: #1d4ed8; border-color: #1d4ed8; }
+  .btn.primary:hover { background: #2563eb; }
+  .btn.danger { background: #7f1d1d; border-color: #7f1d1d; }
+  .btn.danger:hover { background: #991b1b; }
+  .btn svg { width: 14px; height: 14px; }
+
+  .wrap {
+    display: flex;
+    flex: 1;
+    height: calc(100vh - 110px);
+    overflow: hidden;
+  }
+  .pane { height: 100%; overflow: hidden; display: flex; flex-direction: column; }
+  .code-pane { flex: 1; border-right: 1px solid #334155; }
+  .preview-pane { flex: 1; background: #ffffff; color: #0f172a; }
+
+  .editor-wrap {
+    position: relative;
+    flex: 1;
+    display: flex;
+    height: 100%;
+  }
+  .line-numbers {
+    user-select: none;
+    background: #1e293b;
+    color: #64748b;
+    padding: 10px 8px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    border-right: 1px solid #334155;
+    width: 48px;
+    flex-shrink: 0;
+    text-align: right;
+    overflow-y: hidden;
+  }
+  textarea.code {
+    flex: 1;
+    background: #0f172a;
+    color: #e2e8f0;
+    border: none;
+    padding: 10px 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    resize: none;
+    outline: none;
+    white-space: pre;
+    overflow: auto;
+    tab-size: 2;
+  }
+
+  .preview-wrap {
+    flex: 1;
+    overflow: auto;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    background: #f8fafc;
+  }
+  .preview-frame {
+    width: 100%;
+    max-width: 1160px;
+    border: none;
+    background: transparent;
+  }
+
+  .split-pane { flex: 1; border-right: 1px solid #334155; }
+  .split-preview { flex: 1; background: #ffffff; color: #0f172a; }
+  .hidden { display: none !important; }
+
+  .status {
+    background: #1e293b;
+    border-top: 1px solid #334155;
+    padding: 6px 16px;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .status-right { display: flex; gap: 16px; align-items: center; font-variant-numeric: tabular-nums; }
+  .status-right b { color: #f8fafc; }
+
+  @media print {
+    body * { visibility: hidden; }
+    .preview-pane, .preview-pane * { visibility: visible; }
+    .preview-pane { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: #fff; }
+    .preview-frame { visibility: visible; }
+  }
+
+  @page { size: 210mm 297mm; margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <div class="app-title">Kaaria Denis Mwaki — <em>CV</em></div>
+  <div class="spacer"></div>
+  <div class="stats" id="stats">0 lines • 0 B</div>
+</header>
+
+<div class="toolbar">
+  <div class="tab-group">
+    <button class="tab active" data-tab="preview">Preview</button>
+    <button class="tab" data-tab="code">Code</button>
+    <button class="tab" data-tab="split">Split</button>
+  </div>
+  <div class="action-group">
+    <label style="display:flex;align-items:center;gap:6px;cursor:pointer;color:#94a3b8;font-size:0.8rem;">
+      <input type="checkbox" id="wrapToggle"> Wrap
+    </label>
+    <button class="btn" id="btnCopy">Copy</button>
+    <button class="btn primary" id="btnExport">Export PDF</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="pane code-pane split-pane" id="codePane">
+    <div class="editor-wrap">
+      <div class="line-numbers" id="lineNumbers"></div>
+      <textarea class="code" id="htmlInput" spellcheck="false"></textarea>
+    </div>
+  </div>
+  <div class="pane preview-pane split-preview" id="previewPane">
+    <div class="preview-wrap">
+      <iframe class="preview-frame" id="previewFrame" src="about:blank"></iframe>
+    </div>
+  </div>
+</div>
+
+<div class="status">
+  <div id="statusMsg">Ready</div>
+  <div class="status-right" id="statusDetail"></div>
+</div>
+
+<script>
+const DEFAULT_HTML = `<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaaria Denis Mwaki — CV</title>
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { background-color: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    html { background-color: #1f1f1f; }
+  }
+  body {
+    padding: 24px 0;
+    margin: 0 auto;
+    max-width: 1160px !important;
+    border: none !important;
+    background: transparent !important;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #0f172a;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto 12px auto;
+    padding: 18mm 18mm 12mm 18mm;
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  @media screen and (max-width: 600px) {
+    body { padding: 16px 0; }
+    .page {
+      width: 100%;
+      margin: 0 auto 8px auto;
+      border: none;
+      padding: 12px 20px;
+    }
+  }
+  .page-content {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .page-content > * + * { margin-top: 20px; }
+  .page-content > :is(h1, h2, h3, h4) + * { margin-top: 8px; }
+  .page-footer {
+    flex-shrink: 0;
+    margin-top: auto;
+    padding-top: 4mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8.5pt;
+    color: #64748b;
+    border-top: 1px solid #cbd5e1;
+  }
+  @media print {
+    *, *::before, *::after { box-shadow: none !important; text-shadow: none !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { padding: 0; background: none; }
+    .page { margin: 0; border: none; break-after: page; page-break-after: always; }
+    .page:last-child { break-after: auto; page-break-after: auto; }
+  }
+  [contenteditable]:focus { outline: none; }
+
+  /* Blue CV Styling */
+  .cv-header { border-bottom: 2.5px solid #1d4ed8; padding-bottom: 10px; }
+  .cv-name { margin: 0; font-size: 21pt; letter-spacing: 0.04em; color: #1e3a8a; font-weight: 700; line-height: 1.15; }
+  .cv-role { margin: 3px 0 6px 0; font-size: 10.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: #1d4ed8; font-weight: 700; }
+  .cv-meta { margin: 0; font-size: 9.8pt; line-height: 1.45; color: #334155; }
+  .cv-meta a { color: #1d4ed8; text-decoration: none; }
+  h2 { margin: 0; font-size: 12pt; text-transform: uppercase; letter-spacing: 0.06em; color: #1d4ed8; border-bottom: 1px solid #93c5fd; padding-bottom: 3px; }
+  p { margin: 0; font-size: 10.5pt; line-height: 1.48; color: #0f172a; }
+  ul { margin: 0; padding-left: 18px; font-size: 10.3pt; line-height: 1.46; color: #0f172a; }
+  li + li { margin-top: 4px; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 10.5pt; }
+  .entry-title { font-weight: 700; color: #0f172a; }
+  .entry-sub { font-style: italic; color: #334155; }
+  .entry-date { font-weight: 700; color: #1d4ed8; white-space: nowrap; font-size: 10pt; }
+  .entry-block + .entry-block { margin-top: 9px; }
+  a { color: #1d4ed8; text-decoration: none; }
+  code { font-family: 'Courier New', monospace; font-size: 9.6pt; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="page-content">
+    <header class="cv-header">
+      <h1 class="cv-name">Kaaria Denis Mwaki</h1>
+      <p class="cv-role">Full-Stack Software &amp; Web Developer</p>
+      <p class="cv-meta">
+        +254 798 750 585 &nbsp;|&nbsp;
+        <a href="https://mwakidenis.pages.dev">mwakidenis.pages.dev</a> &nbsp;|&nbsp;
+        mwakidenice@gmail.com
+      </p>
+      <p class="cv-meta">
+        GitHub: <a href="https://github.com/mwakidenis1">github.com/mwakidenis1</a> &nbsp;|&nbsp;
+        Blog: <a href="https://mwakidenis.medium.com/">mwakidenis.medium.com</a> &nbsp;|&nbsp;
+        Nairobi, Kenya (UTC+03:00)
+      </p>
+    </header>
+
+    <section>
+      <h2>Objective</h2>
+      <p>Full-stack software and web developer with 3+ years of hands-on experience building scalable web applications, local-first desktop utilities, and open-source tools. Adept at turning complex technical challenges into maintainable systems, leading student and engineering teams, and shipping privacy-respecting software across JavaScript/TypeScript, Python, Rust/Tauri, and C#. Committed to open source, developer ergonomics, and measurable community impact.</p>
+    </section>
+
+    <section>
+      <h2>Skills &amp; Abilities</h2>
+      <ul>
+        <li><strong>Languages &amp; Frameworks:</strong> TypeScript, JavaScript (ES6+), React, Next.js, Node.js, Express, Python, PyQt6, C# (.NET 8 / Windows Forms), Rust (Tauri), Dart/Flutter, Shell, HTML5, CSS3, Tailwind CSS</li>
+        <li><strong>Databases &amp; Backend:</strong> MySQL, PostgreSQL, Prisma, Supabase, REST APIs, Web Streams, Cloudflare Workers &amp; Pages</li>
+        <li><strong>DevOps &amp; Tooling:</strong> Git, GitHub Actions, Wrangler, SourceForge, npm (`@mwakidenis`), Linux/Windows environments, LaTeX</li>
+        <li><strong>Core Strengths:</strong> Systems Design, Technical Leadership, Administration, Cross-Functional Collaboration, Problem-Solving</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Training</h2>
+      <div class="entry-block">
+        <div class="entry-head">
+          <span class="entry-title">Independent Open-Source &amp; Full-Stack Developer</span>
+          <span class="entry-date">GitHub (@mwakidenis1) — 2023–2026</span>
+        </div>
+        <p class="entry-sub">Authored and maintained local-first applications and developer packages, logging 1,726+ contributions across the past year (including 1,457 commits on `ibuku` and 109 commits on `mwakidenis1`).</p>
+        <p>Published zero-dependency utilities and automated CI/CD workflows using GitHub Actions and Cloudflare Workers.</p>
+      </div>
+      <div class="entry-block">
+        <div class="entry-head">
+          <span class="entry-title">Software Development Program Graduate</span>
+          <span class="entry-date">Power Learn Project Academy — 2025–2026</span>
+        </div>
+        <p>Completed an intensive software development curriculum focused on building, testing, and deploying full-stack web applications.</p>
+      </div>
+      <div class="entry-block">
+        <div class="entry-head">
+          <span class="entry-title">Safaricom Cloud Computing Training</span>
+          <span class="entry-date">Safaricom — 2025</span>
+        </div>
+        <p>Completed cloud computing training covering deployment pipelines, modern architectures, and scalable web infrastructure.</p>
+      </div>
+      <div class="entry-block">
+        <div class="entry-head">
+          <span class="entry-title">Certified Fullstack Web Developer</span>
+          <span class="entry-date">FreeCodeCamp — 2024–2025</span>
+        </div>
+        <p>Built hands-on proficiency in JavaScript, TypeScript, Node.js, Python, MySQL, and cloud fundamentals through project-based coursework.</p>
+      </div>
+      <div class="entry-block">
+        <div class="entry-head">
+          <span class="entry-title">Safaricom Immersive 5G Training</span>
+          <span class="entry-date">Safaricom — 2024</span>
+        </div>
+        <p>Participated in a Safaricom-sponsored training program focused on 5G capabilities, immersive experiences, and modern web architectures.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry-block">
+        <div class="entry-head">
+          <span class="entry-title">Meru University of Science and Technology</span>
+          <span class="entry-date">2026</span>
+        </div>
+        <p class="entry-sub">Bachelor of Science in Computer Science (Completed 2026)</p>
+        <p>Achievements: Top-ranked winner in multiple hackathons hosted by the Computing Society.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>ibuku (Authoring &amp; Publishing Studio):</strong> Local-first desktop and web studio for novelists featuring multi-strand timelines, living codexes, dual-view annotations, and typesetting (TypeScript).</li>
+        <li><strong>M-Pesa Based WiFi Billing System:</strong> Automated hotspot billing platform integrated with M-Pesa STK Push for instant access, built with Node.js, MySQL, Next.js, and React.</li>
+        <li><strong>CCS3301 Systems Programming Assignment:</strong> Commercial parking management desktop simulator built with C# and Windows Forms on .NET 8.</li>
+        <li><strong>University Chatbot (`university-chatbot`):</strong> Flask-based information assistant for MUST with typo-tolerant routing, built-in prospectus fallback, and optional MySQL storage.</li>
+        <li><strong>TakaSmart Reward System:</strong> Gamified smart recycling platform built with React, TypeScript, Tailwind CSS, and Supabase.</li>
+        <li><strong>Green AI Waste-to-Energy Platform:</strong> Predictive analytics and real-time monitoring concept for waste-to-energy operations.</li>
+        <li><strong>Recipe-bOOk:</strong> Web application for discovering and preparing Swahili and Kenyan dishes.</li>
+        <li><strong>meta-onion:</strong> Educational shell tooling repository with documented usage boundaries and safety disclaimers.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>References</h2>
+      <ul>
+        <li>Dr. Amos Chege — Computer Science Instructor, Meru University of Science and Technology | <a href="https://www.must.ac.ke">www.must.ac.ke</a></li>
+        <li>Instructor Chakin — FreeCodeCamp | chakin@gmail.com</li>
+      </ul>
+    </section>
+  </div>
+  <footer class="page-footer">
+    <span>mwakidenis1/cv is licensed under MIT, © Kaaria Denis Mwaki 2026</span>
+    <span><a href="https://github.com/mwakidenis1/cv">github.com/mwakidenis1/cv</a></span>
+  </footer>
+</div>
+</body></html>`;
+
+const htmlInput = document.getElementById('htmlInput');
+const lineNumbers = document.getElementById('lineNumbers');
+const previewFrame = document.getElementById('previewFrame');
+const statsEl = document.getElementById('stats');
+const statusMsg = document.getElementById('statusMsg');
+const statusDetail = document.getElementById('statusDetail');
+const wrapToggle = document.getElementById('wrapToggle');
+const tabs = document.querySelectorAll('.tab');
+const codePane = document.getElementById('codePane');
+const previewPane = document.getElementById('previewPane');
+
+let currentHtml = DEFAULT_HTML;
+let updateTimer;
+
+function init() {
+  htmlInput.value = DEFAULT_HTML;
+  renderLineNumbers();
+  updateStats();
+  renderPreview();
+  setupListeners();
+}
+
+function setupListeners() {
+  htmlInput.addEventListener('input', () => {
+    currentHtml = htmlInput.value;
+    renderLineNumbers();
+    updateStats();
+    clearTimeout(updateTimer);
+    updateTimer = setTimeout(renderPreview, 300);
+    statusMsg.textContent = 'Editing…';
+  });
+
+  wrapToggle.addEventListener('change', () => {
+    htmlInput.style.whiteSpace = wrapToggle.checked ? 'pre-wrap' : 'pre';
+  });
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const mode = tab.dataset.tab;
+      codePane.classList.toggle('hidden', mode === 'preview');
+      previewPane.classList.toggle('hidden', mode === 'code');
+      if (mode === 'preview' || mode === 'split') renderPreview();
+    });
+  });
+
+  document.getElementById('btnCopy').addEventListener('click', () => {
+    htmlInput.select();
+    document.execCommand('copy');
+    statusMsg.textContent = 'Copied to clipboard';
+    setTimeout(() => statusMsg.textContent = 'Ready', 1200);
+  });
+
+  document.getElementById('btnExport').addEventListener('click', () => {
+    statusMsg.textContent = 'Printing to PDF…';
+    const win = window.open('', '_blank');
+    win.document.write(currentHtml);
+    win.document.close();
+    win.focus();
+    setTimeout(() => {
+      win.print();
+      win.close();
+      statusMsg.textContent = 'PDF export triggered';
+      setTimeout(() => statusMsg.textContent = 'Ready', 1500);
+    }, 250);
+  });
+}
+
+function renderLineNumbers() {
+  const lines = currentHtml.split('\n');
+  lineNumbers.innerHTML = lines.map((_, i) => i + 1).join('\n');
+}
+
+function updateStats() {
+  const lines = currentHtml.split('\n').length;
+  const bytes = new TextEncoder().encode(currentHtml).length;
+  const kb = (bytes / 1024).toFixed(1);
+  statsEl.textContent = `${lines} lines • ${kb} KB`;
+  statusDetail.textContent = `${lines} lines • ${bytes} B`;
+}
+
+function renderPreview() {
+  const doc = previewFrame.contentDocument || previewFrame.contentWindow.document;
+  doc.open();
+  doc.write(currentHtml);
+  doc.close();
+}
+
+init();
+</script>
+</body>
+</html>
