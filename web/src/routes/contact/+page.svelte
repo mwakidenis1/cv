@@ -57,7 +57,7 @@
 		and GitHub at
 		<a href="https://github.com/mwakidenis1">@mwakidenis1</a>
 		. A catalog of my recent open source apps can be found at
-		<a href="https://apps.mwakidenis.pages.dev">apps.mwakidenis.pages.dev</a>
+		<a href="https://mwakidenis.pages.dev/#projects">mwakidenis.pages.dev/#projects</a>
 	</p>
 	<p>
 		To see if I'd be a good fit for your team, you can view my <a href={base + '/ideal-role'}>ideal role</a>

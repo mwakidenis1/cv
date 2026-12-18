@@ -88,7 +88,7 @@
 	my
 	<a href={base + '/intro'}>intro</a>
 	page. Or if you prefer to see my past work, take a look at my published apps at
-	<a href="https://apps.mwakidenis.pages.dev">apps.mwakidenis.pages.dev</a>
+	<a href="https://mwakidenis.pages.dev/#projects">mwakidenis.pages.dev/#projects</a>
 </p>
 
 <h2>Get in Touch</h2>

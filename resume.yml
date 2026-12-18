@@ -17,8 +17,8 @@ extra-links:
     text: See all previous roles at linkedin.com/in/denis-kaaria-919351398
     link: https://www.linkedin.com/in/denis-kaaria-919351398
   projects:
-    text: See example projects built with each technology at apps.mwakidenis.pages.dev
-    link: https://apps.mwakidenis.pages.dev/
+    text: See example projects built with each technology at mwakidenis.pages.dev/#projects
+    link: https://mwakidenis.pages.dev/#projects
 education:
 - institution: Meru University
   area: Computer Science

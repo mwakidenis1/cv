@@ -300,9 +300,9 @@
 <p class="projects-more">
 	The above is just to demonstrate my proficiency in the given tech stacks. But I'm very quick to
 	pick up new technologies. You can view my full catalog of apps at <a
-		href="https://apps.mwakidenis.pages.dev"
+		href="https://mwakidenis.pages.dev/#projects"
 	>
-		apps.mwakidenis.pages.dev
+		mwakidenis.pages.dev/#projects
 	</a>
 	, or even more of my apps on my
 	<a href="https://github.com/mwakidenis1?tab=repositories&q=&type=&language=&sort=stargazers">

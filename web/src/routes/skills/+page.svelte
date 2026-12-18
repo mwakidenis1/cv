@@ -114,7 +114,7 @@
 			<br />
 			For a full-list of programming languages and frameworks I've worked extensively with, as well as
 			links to code written in each, please reference
-			<a href="https://apps.mwakidenis.pages.dev">apps.mwakidenis.pages.dev</a>.
+			<a href="https://mwakidenis.pages.dev/#projects">mwakidenis.pages.dev/#projects</a>.
 			<br />
 			<br />
 			For the soft skills, I can provide references, or put you in touch with previous colleagues who
