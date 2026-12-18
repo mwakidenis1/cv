@@ -10,7 +10,7 @@
 		if (browser) {
 			try {
 				// Try to download the PDF directly from the website
-				const pdfUrl = '/kaaria-denis-mwaki-cv.pdf';
+				const pdfUrl = `${base}/kaaria-denis-mwaki-cv.pdf`;
 
 				// Check if the PDF exists
 				const response = await fetch(pdfUrl, { method: 'HEAD' });

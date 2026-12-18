@@ -26,6 +26,40 @@ jobs:
         with:
           node-version: 20
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: 'lib/requirements.txt'
+
+      - name: Install LaTeX (optimized)
+        run: |
+          if [ ! -f "/usr/bin/xelatex" ]; then
+            echo "Installing LaTeX packages..."
+            sudo apt-get update -qq -o Acquire::Languages=none
+            sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+              texlive-xetex \
+              texlive-fonts-recommended \
+              texlive-latex-extra \
+              fonts-font-awesome \
+              && sudo apt-get clean \
+              && sudo rm -rf /var/lib/apt/lists/*
+          else
+            echo "LaTeX already available"
+          fi
+
+      - name: Install Python dependencies
+        run: |
+          pip install -r lib/requirements.txt
+
+      - name: Generate CV PDF
+        run: |
+          mkdir -p out
+          python lib/generate.py --resume resume.yml --template template.jinja --output tex/resume.tex
+          python lib/compile.py --input tex/resume.tex --output out/KAARIA-DENIS-MWAKI-CV.pdf
+          ls -la out/KAARIA-DENIS-MWAKI-CV.pdf
+
       - name: Install dependencies
         working-directory: web
         run: npm install
@@ -45,6 +79,16 @@ jobs:
           cp cv.html cv-html-pdf-app.html web/build/
           cp web/static/.nojekyll web/build/.nojekyll
           touch web/build/.nojekyll
+
+      - name: Copy PDF to website build
+        run: |
+          if [ -f "out/KAARIA-DENIS-MWAKI-CV.pdf" ]; then
+            cp "out/KAARIA-DENIS-MWAKI-CV.pdf" "web/build/kaaria-denis-mwaki-cv.pdf"
+            echo "PDF copied to website build as kaaria-denis-mwaki-cv.pdf"
+            ls -lh web/build/kaaria-denis-mwaki-cv.pdf
+          else
+            echo "CV build failed or PDF not found, deploying website without PDF"
+          fi
 
       - name: Verify build output
         run: |

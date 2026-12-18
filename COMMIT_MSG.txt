@@ -1,0 +1,3 @@
+fix: resolve cv download 404 by prefixing pdf url with base path
+
+download page now uses ${base}/kaaria-denis-mwaki-cv.pdf instead of root-relative /kaaria-denis-mwaki-cv.pdf so it works under the /cv github pages base path. pages.yml now generates the cv pdf during the pages deploy job and copies it into web/build/ so the download target exists. also added a pale dark blue header-tab section around KAARIA DENIS MWAKI, mwakidenice@gmail.com, github.com/mwakidenis1, and Nairobi, Kenya spanning edge to edge in the sidebar.
