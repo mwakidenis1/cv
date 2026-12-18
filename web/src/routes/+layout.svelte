@@ -109,7 +109,7 @@
 		<div class="aside-inner">
 			<a href={base} class="no-underline"><h1>CV: KAARIA DENIS MWAKI</h1></a>
 			<h2 class="job-title">Principal Engineer</h2>
-			<img class="profile-picture" width="300" src={base + '/profile-picture.jpg'} alt="KAARIA DENIS MWAKI" />
+			<img class="profile-picture" width="300" src="https://github.com/mwakidenis1.png" alt="KAARIA DENIS MWAKI" />
 			<ul class="socials">
 				{#each socials as { name, url, icon, color }}
 					<li style="--hover-color: {color}">
