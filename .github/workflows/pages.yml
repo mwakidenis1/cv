@@ -28,16 +28,18 @@ jobs:
 
       - name: Install dependencies
         working-directory: web
-        run: npm ci
+        run: npm install
 
       - name: Build static site
         working-directory: web
         run: npm run build
         env:
-          GITHUB_PAGES: true
+          GITHUB_PAGES: "true"
 
-      - name: Copy standalone HTML files
-        run: cp cv.html cv-html-pdf-app.html web/build/
+      - name: Copy standalone HTML files and disable Jekyll
+        run: |
+          cp cv.html cv-html-pdf-app.html web/build/
+          touch web/build/.nojekyll
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
