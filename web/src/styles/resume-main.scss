@@ -12,11 +12,33 @@
 		font-size: 1.4rem;
 		font-weight: 600;
 	}
-	h2 {
-		margin: 1.5rem 0 0 0;
-		font-size: 1.2rem;
+	.job-header {
+		display: flex;
+		align-items: baseline;
+		gap: 0.5rem;
+		flex-wrap: wrap;
 		border-bottom: 2px solid #d1cfcf;
+		padding-bottom: 0.5rem;
+	}
+
+	.job-position {
+		font-weight: 600;
+		font-size: 1rem;
 		text-transform: capitalize;
+		white-space: nowrap;
+	}
+
+	.job-at {
+		color: #a4a4a4;
+		font-size: 0.85rem;
+		white-space: nowrap;
+	}
+
+	.job-company {
+		font-weight: 600;
+		font-size: 1rem;
+		text-transform: capitalize;
+		white-space: nowrap;
 	}
 	h3 {
 		margin: 0.75rem 0 0.25rem 0;

@@ -14,15 +14,15 @@
 
 {#each experience as job}
 	<div class="job">
-		<h2>
+		<h2 class="job-header">
 			{#if job.companyUrl && job.companyLogo}
 				<a href={job.companyUrl} target="_blank" rel="nofollow" class="no-underline">
 					<img width="128" src={job.companyLogo} alt={job.company} />
 				</a>
 			{/if}
-			<span>{job.position}</span>
-			at
-			<span>{job.company}</span>
+			<span class="job-position">{job.position}</span>
+			<span class="job-at">at</span>
+			<span class="job-company">{job.company}</span>
 		</h2>
 		<p class="dates">{job.datesWorked}</p>
 
