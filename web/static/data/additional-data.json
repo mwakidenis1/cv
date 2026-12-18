@@ -44,7 +44,7 @@
 		{
 			"company": "loveholidays",
 			"companyUrl": "https://loveholidays.com",
-			"companyLogo": "https://pixelflare.cc/alicia/icons/loveholidays",
+			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/loveholidays",
 			"jobTitle": "Staff Engineer",
 			"datesWorked": "November 2024 - Present",
 			"responsibilities": "",
@@ -53,7 +53,7 @@
 		{
 			"company": "AND.Digital",
 			"companyUrl": "https://and.digital/",
-			"companyLogo": "https://pixelflare.cc/alicia/icons/and-digital",
+			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/and-digital",
 			"jobTitle": "Principle Engineer",
 			"datesWorked": "August 2022 - Oct 2024",
 			"responsibilities": "As a member of the Practice Group within Hamilton Club, I work across several client projects, ensuring that code quality, maintainability and security are top notch. I'm responsible for training up our developers, helping them gain the skills necessary to best support our clients. I'm always up for trying out new tech, so that I'm in a good position to choose the best tech stacks on a per-client basis.",
@@ -61,17 +61,17 @@
 			"projects": [
 				{
 					"name": "International SOS",
-					"logo": "https://pixelflare.cc/alicia/icons/international-sos",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/international-sos",
 					"description": ""
 				},
 				{
 					"name": "Sports Direct",
-					"logo": "https://pixelflare.cc/alicia/icons/sports-direct",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/sports-direct",
 					"description": ""
 				},
 				{
 					"name": "Lloyds Bank",
-					"logo": "https://pixelflare.cc/alicia/icons/lloyds-bank",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/lloyds-bank",
 					"description": ""
 				}
 			],
@@ -97,27 +97,27 @@
 			"projects": [
 				{
 					"name": "Futr.AI",
-					"logo": "https://pixelflare.cc/alicia/icons/futr-ai",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/futr-ai",
 					"description": ""
 				},
 				{
 					"name": "Shell",
-					"logo": "https://pixelflare.cc/alicia/icons/shell",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/shell",
 					"description": ""
 				},
 				{
 					"name": "Shell Recharge",
-					"logo": "https://pixelflare.cc/alicia/icons/shell-recharge",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/shell-recharge",
 					"description": ""
 				},
 				{
 					"name": "Machine Max",
-					"logo": "https://pixelflare.cc/alicia/icons/machine-max",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/machine-max",
 					"description": ""
 				},
 				{
 					"name": "Ctemplar",
-					"logo": "https://pixelflare.cc/alicia/icons/ctemplar",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/ctemplar",
 					"description": ""
 				}
 			],
@@ -126,7 +126,7 @@
 		{
 			"company": "Accenture",
 			"companyUrl": "https://www.accenture.com/",
-			"companyLogo": "https://pixelflare.cc/alicia/icons/accenture",
+			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/accenture",
 			"jobTitle": "Software Developer",
 			"datesWorked": "June 2014 - February 2019",
 			"responsibilities": "After joining as an associate, I had the opportunity to work on a range of exciting client projects, each with their own challenges, his helped me to develop my skills and knowledge in a variety of areas. Over time I worked my way up to a senior role, where I could actively deliver high quality solutions to clients.",
@@ -134,32 +134,32 @@
 			"projects": [
 				{
 					"name": "E.ON",
-					"logo": "https://pixelflare.cc/alicia/icons/e-on",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/e-on",
 					"description": ""
 				},
 				{
 					"name": "B&Q",
-					"logo": "https://pixelflare.cc/alicia/icons/b-and-q",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/b-and-q",
 					"description": ""
 				},
 				{
 					"name": "Boots",
-					"logo": "https://pixelflare.cc/alicia/icons/boots",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/boots",
 					"description": ""
 				},
 				{
 					"name": "TK Maxx",
-					"logo": "https://pixelflare.cc/alicia/icons/tk-maz",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/tk-maz",
 					"description": ""
 				},
 				{
 					"name": "Vodafone",
-					"logo": "https://pixelflare.cc/alicia/icons/vodafone",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/vodafone",
 					"description": ""
 				},
 				{
 					"name": "UKI Innovation Center",
-					"logo": "https://pixelflare.cc/alicia/icons/accenture-innovation-centers",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/accenture-innovation-centers",
 					"description": ""
 				}
 			],
@@ -168,7 +168,7 @@
 		{
 			"company": "University of Oxford",
 			"companyUrl": "https://www.ox.ac.uk/",
-			"companyLogo": "https://pixelflare.cc/alicia/icons/university-of-oxford",
+			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/university-of-oxford",
 			"jobTitle": "Intern",
 			"datesWorked": "June 2013 - September 2013",
 			"responsibilities": "Worked on developing a Java application which would calculate the most effective mg of antimalarial drug, per kg or patient body weight, to prevent vaccine resistance building up. Involved dealing with millions of patient records, which were often in varying formats and units.",
@@ -176,7 +176,7 @@
 			"projects": [
 				{
 					"name": "WWARN",
-					"logo": "https://pixelflare.cc/alicia/icons/wwarn",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/wwarn",
 					"description": ""
 				}
 			],
@@ -185,7 +185,7 @@
 		{
 			"company": "British Army",
 			"companyUrl": "https://www.army.mod.uk/",
-			"companyLogo": "https://pixelflare.cc/alicia/icons/british-army",
+			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/british-army",
 			"jobTitle": "Soldier",
 			"datesWorked": "",
 			"responsibilities": "",
@@ -193,17 +193,17 @@
 			"projects": [
 				{
 					"name": "Signals",
-					"logo": "https://pixelflare.cc/alicia/icons/royal-corps-of-signals",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/royal-corps-of-signals",
 					"description": ""
 				},
 				{
 					"name": "Oxford UOTC",
-					"logo": "https://pixelflare.cc/alicia/icons/oxford-uni-otc",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/oxford-uni-otc",
 					"description": ""
 				},
 				{
 					"name": "Intelligence Corps",
-					"logo": "https://pixelflare.cc/alicia/icons/inteligence-corps",
+					"logo": "https://pixelflare.cc/mwakidenis1/icons/inteligence-corps",
 					"description": ""
 				}
 			]
@@ -401,19 +401,19 @@
 		"email": "mwakidenice@gmail.com",
 		"website": "https://mwakidenis.pages.dev",
 		"socials": {
-			"Twitter": "Lissy_Sykes",
+			"Twitter": "mwakidenis1",
 			"GitHub": "mwakidenis1",
 			"Dev.to": "mwakidenis1",
 			"Mastodon": "@mwakidenis1",
 			"LinkedIn": "in/denis-kaaria-919351398",
-			"Instagram": "liss.sykes",
+			"Instagram": "mwakidenis1",
 			"Reddit": "mwakidenis1",
-			"StackOverflow": "979052/alicia",
+			"StackOverflow": "979052/KAARIA DENIS MWAKI",
 			"KeyBase": "KAARIA DENIS MWAKI",
-			"Facebook": "Liss.Sykes",
-			"PeerList": "alicia",
+			"Facebook": "mwakidenis1",
+			"PeerList": "KAARIA DENIS MWAKI",
 			"CodersRank": "mwakidenis1",
-			"OMG.lol": "alicia"
+			"OMG.lol": "KAARIA DENIS MWAKI"
 		},
 		"socialButtonLimit": 6,
 		"mailerConfig": {
@@ -428,7 +428,7 @@
 	"about": {
 		"intro": "Just your average dev...",
 		"bio": [
-			"I'm Alicia, a London-based software engineer.",
+			"I'm Kaaria Denis Mwaki, a Nairobi-based software engineer.",
 			"I have a particular interest in privacy-respecting software, as well as security.\n      I've carried out a few audits, and authored the initial versions of\n      <a href=\"https://github.com/mwakidenis1/personal-security-checklist\">Personal Security Checklist</a>\n      and <a href=\"https://github.com/mwakidenis1/awesome-privacy\">Awesome Privacy</a>.",
 			"I enjoy going to (<a href=\"https://notes.mwakidenis.pages.dev/p/0s5s3uOtKj\">and sometimes winning!</a>) hackathons.\n      And if you're London-based, you'll probably have bumped into me at a tech meetup.",
 			"I love Linux, and (imo) have a neat\n      <a href=\"https://github.com/mwakidenis1/dotfiles\">dotfiles setup</a> which I'm always tweaking.\n      And I have a small homelab, that I'm using to learn more about system administration,\n      and host my own services to (attempt to) escape big tech.\n      I made <a href=\"https://github.com/mwakidenis1/dashy\">dashboard app</a> for it.\n      ",
@@ -595,5 +595,6 @@
 		"security": ["Nmap", "OWASPZAP", "BurpSuite", "Wireshark"]
 	}
 }
+
 
 
