@@ -1,3 +1,0 @@
-fix: replace non-owned projects with owned projects in downloaded CV
-
-resume.yml projects section now lists meta-onion, ibuku, and CCS3301-Systems-Programming-Assignment instead of Dashy, Web-Check, AdGuardian, Digital Defense, and Domain Locker which are not owned by mwakidenis1.
