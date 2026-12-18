@@ -35,7 +35,7 @@
 
 		`A cause close to my heart is local-first, zero-telemetry software and user privacy.
       I believe people should own their data and be able to run their tools without unnecessary cloud lock-in
-      or tracking—a principle that shapes projects like ibuku and the libraries I publish.`,
+      or tracking—a principle that shapes projects like Frasers Group and the libraries I publish.`,
 
 		`When I'm not shipping commits or refactoring a repo, you'll usually find me tinkering with Windows
       networking quirks, writing about tech, or brainstorming the next open-source utility to build.`
@@ -91,4 +91,5 @@
 		}
 	}
 </style>
+
 
