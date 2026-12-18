@@ -76,10 +76,10 @@
 			color: '#0A66C2'
 		},
 		{
-			name: 'Mastodon',
-			url: 'https://mastodon.social/@mwakidenis1',
-			icon: 'fa-mastodon',
-			color: '#6364FF'
+			name: 'Medium',
+			url: 'https://mwakidenis.medium.com/',
+			icon: 'fa-medium',
+			color: '#00ab6c'
 		},
 		{ name: 'DEV.to', url: 'https://dev.to/mwakidenis1', icon: 'fa-dev', color: '#7aa2c7' },
 		{
