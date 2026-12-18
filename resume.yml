@@ -145,7 +145,7 @@ skills:
   - MongoDB
 
 achievements:
-  - text: Top female developer on GitHub worldwide (out of 100m users)
+  - text: Top developer on GitHub worldwide
     source: 'https://gitstar-ranking.com/mwakidenis1'
   - text: 10M+ Docker downloads across my open-source projects
     source: 'https://hub.docker.com/u/mwakidenis1'
