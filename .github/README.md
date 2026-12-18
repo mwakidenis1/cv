@@ -120,6 +120,41 @@ These are triggered either by the [`Makefile`](Makefile) or via GitHub Actions w
 
 ---
 
+## Hosting Guide
+
+The site builds to static HTML and can be hosted anywhere static files are served. Two paths are supported out of the box.
+
+### Option A — GitHub Pages (recommended)
+
+GitHub Pages serves project repositories under a subpath (`/cv/` instead of `/`), so the build is configured with `paths.base = '/cv'` when `GITHUB_PAGES=true`.
+
+1. Push to `main` (or run the workflow manually from the Actions tab).
+2. The [`pages.yml`](.github/workflows/pages.yml) workflow builds the SvelteKit site with the static adapter and deploys it to the `github-pages` environment.
+3. In repo settings at **https://github.com/mwakidenis1/cv/settings/pages**, set **Build and deployment → Source** to **GitHub Actions**.
+4. Your site goes live at **https://mwakidenis1.github.io/cv/**.
+5. The workflow also copies [`cv.html`](cv.html) and [`cv-html-pdf-app.html`](cv-html-pdf-app.html) into the build output, reachable at `/cv/cv.html` and `/cv/cv-html-pdf-app.html`.
+6. An empty `.nojekyll` file in `web/static/` prevents GitHub Pages from running Jekyll over the build.
+
+### Option B — Cloudflare Pages
+
+Cloudflare Pages serves from the root domain, so `paths.base` is empty (`''`).
+
+1. Build locally with `GITHUB_PAGES` unset (or `false`): `cd web && npm run build`
+2. Deploy the output folder: `npx wrangler pages deploy web/build --project-name=cv --branch=main`
+3. Your site goes live at **https://cv.mwakidenis.pages.dev/**.
+
+### Standalone HTML (no build required)
+
+If you only need the print-ready CV and do not want to run a build at all:
+
+1. Open [`cv.html`](cv.html) in any modern browser.
+2. The default Kaaria Denis Mwaki CV is already loaded.
+3. Click **Export PDF** and choose **"Save as PDF"** in the print dialog.
+
+No LaTeX or `xelatex` installation is required for any of these options.
+
+---
+
 ## Contributing
 
 ### Pull Requests
