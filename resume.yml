@@ -152,7 +152,7 @@ achievements:
   - text: 10+ global hackathon wins, demonstrating rapid innovation
     source: 'https://notes.mwakidenis.pages.dev/p/0s5s3uOtKj'
   - text: 1M+ lines of code authored, maintainer of 100+ repos, powering 1M+ annual unique users
-    source: 'https://codestats.net/users/alicia'
+    source: 'https://codestats.net/users/mwakidenis1'
   - text: 10k+ subscribers on DEV.to blog demonstrating community impact and reach
     source: 'https://dev.to/mwakidenis1'
   - text: Top 1% contributor on StackOverflow
@@ -203,6 +203,7 @@ projects:
   url: 'https://domain-locker.com/'
   language: 'Angular'
   stars: '300'
+
 
 
 
