@@ -162,7 +162,24 @@ awards:
   source: 'https://oxon.bcs.org/2016/06/27/annual-student-prizes-2016/'
 
 projects:
-
+- name: 'Meta Onion'
+  description: 'Educational reverse-shell orchestration framework with Tor, Nginx proxy, and onion routing'
+  github: 'mwakidenis1/meta-onion'
+  url: 'https://github.com/mwakidenis1/meta-onion'
+  language: 'Shell'
+  stars: '15'
+- name: 'ibuku'
+  description: 'Authoring & Publishing Studio for Novelists — local-first studio for multi-strand timelines, living codexes, dual-view comments, and typesetting'
+  github: 'mwakidenis1/ibuku'
+  url: 'https://github.com/mwakidenis1/ibuku'
+  language: 'TypeScript'
+  stars: '15'
+- name: 'CCS3301 Systems Programming Assignment'
+  description: 'Commercial Parking Management System — desktop app built with C# and Windows Forms on .NET 8'
+  github: 'mwakidenis1/CCS3301-Systems-Programming-Assignment'
+  url: 'https://github.com/mwakidenis1/CCS3301-Systems-Programming-Assignment'
+  language: 'C#'
+  stars: '16'
 
 
 
