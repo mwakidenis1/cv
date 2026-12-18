@@ -1,0 +1,3 @@
+fix: replace pink headerbg with pale dark blue in LaTeX CV and fix name/email
+
+resume-format.cls changed headerbg from #F04C8A (pink) to #7aa2c7 (pale dark blue) so the downloaded CV header tab is no longer pink. tex/resume.tex fixed last name from Sykes to MWAKI and email from hello@mwakidenis.pages.dev to mwakidenice@gmail.com.
