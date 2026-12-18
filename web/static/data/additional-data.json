@@ -1,4 +1,4 @@
-{
+﻿{
 	"title": "KAARIA DENIS MWAKI",
 	"description": "",
 	"source": "https://github.com/mwakidenis1/my-website",
@@ -43,7 +43,7 @@
 		{
 			"company": "loveholidays",
 			"companyUrl": "https://loveholidays.com",
-			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/loveholidays",
+			"companyLogo": "",
 			"jobTitle": "Staff Engineer",
 			"datesWorked": "November 2024 - Present",
 			"responsibilities": "",
@@ -52,7 +52,7 @@
 		{
 			"company": "AND.Digital",
 			"companyUrl": "https://and.digital/",
-			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/and-digital",
+			"companyLogo": "",
 			"jobTitle": "Principle Engineer",
 			"datesWorked": "August 2022 - Oct 2024",
 			"responsibilities": "As a member of the Practice Group within Hamilton Club, I work across several client projects, ensuring that code quality, maintainability and security are top notch. I'm responsible for training up our developers, helping them gain the skills necessary to best support our clients. I'm always up for trying out new tech, so that I'm in a good position to choose the best tech stacks on a per-client basis.",
@@ -60,17 +60,17 @@
 			"projects": [
 				{
 					"name": "International SOS",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/international-sos",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Sports Direct",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/sports-direct",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Lloyds Bank",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/lloyds-bank",
+					"logo": "",
 					"description": ""
 				}
 			],
@@ -96,27 +96,27 @@
 			"projects": [
 				{
 					"name": "Futr.AI",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/futr-ai",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Shell",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/shell",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Shell Recharge",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/shell-recharge",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Machine Max",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/machine-max",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Ctemplar",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/ctemplar",
+					"logo": "",
 					"description": ""
 				}
 			],
@@ -125,7 +125,7 @@
 		{
 			"company": "Accenture",
 			"companyUrl": "https://www.accenture.com/",
-			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/accenture",
+			"companyLogo": "",
 			"jobTitle": "Software Developer",
 			"datesWorked": "June 2014 - February 2019",
 			"responsibilities": "After joining as an associate, I had the opportunity to work on a range of exciting client projects, each with their own challenges, his helped me to develop my skills and knowledge in a variety of areas. Over time I worked my way up to a senior role, where I could actively deliver high quality solutions to clients.",
@@ -133,32 +133,32 @@
 			"projects": [
 				{
 					"name": "E.ON",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/e-on",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "B&Q",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/b-and-q",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Boots",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/boots",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "TK Maxx",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/tk-maz",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "Vodafone",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/vodafone",
+					"logo": "",
 					"description": ""
 				},
 				{
 					"name": "UKI Innovation Center",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/accenture-innovation-centers",
+					"logo": "",
 					"description": ""
 				}
 			],
@@ -175,7 +175,7 @@
 			"projects": [
 				{
 					"name": "WWARN",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/wwarn",
+					"logo": "",
 					"description": ""
 				}
 			],
@@ -183,8 +183,8 @@
 		},
 		{
 			"company": "British Army",
-			"companyUrl": "https://www.army.mod.uk/",
-			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/british-army",
+			"companyUrl": "https://must.ac.ke/",
+			"companyLogo": "",
 			"jobTitle": "Soldier",
 			"datesWorked": "",
 			"responsibilities": "",
@@ -192,7 +192,7 @@
 			"projects": [
 				{
 					"name": "Signals",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/royal-corps-of-signals",
+					"logo": "",
 					"description": ""
 				},
 				{
@@ -202,7 +202,7 @@
 				},
 				{
 					"name": "Intelligence Corps",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/inteligence-corps",
+					"logo": "",
 					"description": ""
 				}
 			]
@@ -594,6 +594,7 @@
 		"security": ["Nmap", "OWASPZAP", "BurpSuite", "Wireshark"]
 	}
 }
+
 
 
 
