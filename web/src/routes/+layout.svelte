@@ -114,6 +114,7 @@
 					<span class="contact-item"><i class="fa-solid fa-globe"></i> github.com/mwakidenis1</span>
 					<span class="contact-item"><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</span>
 				</div>
+				<p class="header-tagline">I help organisations turn complex technical challenges into simple, scalable solutions that make a real impact.</p>
 			</div>
 			<img class="profile-picture" width="300" src="https://github.com/mwakidenis1.png" alt="KAARIA DENIS MWAKI" />
 			<ul class="socials">
@@ -256,6 +257,13 @@
 
 	.contact-item i {
 		color: var(--primary);
+	}
+
+	.header-tagline {
+		margin: 0.75rem 0 0 0;
+		font-size: 0.95rem;
+		color: var(--text-color);
+		font-style: italic;
 	}
 </style>
 
