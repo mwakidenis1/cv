@@ -1,3 +1,0 @@
-feat: add tagline to pale dark blue header highlight section
-
-header-tab now includes the tagline "I help organisations turn complex technical challenges into simple, scalable solutions that make a real impact." alongside KAARIA DENIS MWAKI, mwakidenice@gmail.com, github.com/mwakidenis1, and Nairobi, Kenya, all wrapped in the pale dark blue #bcd4e6 highlight block spanning edge to edge in the sidebar.
