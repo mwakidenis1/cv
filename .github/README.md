@@ -1,6 +1,6 @@
 ﻿<h1 align="center">Kaaria Denis Mwaki — CV</h1>
 <p align="center">
-<a href="https://github.com/mwakidenis1/cv"><img src="https://pixelflare.cc/mwakidenis1/logo/cv/w128" width="48" /><br /></a>
+<a href="https://github.com/mwakidenis1/cv"><img src=".github/logo.png" width="48" /><br /></a>
 <i>This repo contains the source for my personal CV</i>
 <br />
 <i>A website (Svelte) and PDF (generated from HTML, no LaTeX required)</i>
@@ -174,7 +174,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 <p align="center">
   <i>© <a href="https://mwakidenis.pages.dev">KAARIA DENIS MWAKI</a> 2024</i><br>
   <i>Licensed under <a href="https://gist.github.com/mwakidenis1/143d2ee01ccc5c052a17">MIT</a></i><br>
-  <a href="https://github.com/mwakidenis1"><img src="https://pixelflare.cc/mwakidenis1/images/octoface.webp?w=64" /></a><br>
+  <a href="https://github.com/mwakidenis1"><img src=".github/logo.png" width="64" /></a><br>
   <sup>Thanks for visiting :)</sup>
 </p>
 
