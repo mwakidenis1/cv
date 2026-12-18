@@ -183,7 +183,7 @@ No point in raising issues here. It works on my machine. Therefore I see no issu
 
 ```
 The MIT License (MIT)
-Copyright (c) KAARIA DENIS MWAKI <mwakidenis@omg.com>
+Copyright (c) KAARIA DENIS MWAKI <mwakidenice@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
