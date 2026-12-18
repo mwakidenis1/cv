@@ -67,7 +67,7 @@
 		},
 		{
 			award: 'Best Final Year CompSci Project',
-			issuer: 'British Computer Society, Oxford',
+			issuer: 'Meru University Computing Society',
 			source: 'https://oxon.bcs.org/2016/06/27/annual-student-prizes-2016/'
 		}
 	];

@@ -165,9 +165,9 @@
 			"technologies": ["C#", "Angular", "Node", "AWS"]
 		},
 		{
-			"company": "University of Oxford",
-			"companyUrl": "https://www.ox.ac.uk/",
-			"companyLogo": "https://pixelflare.cc/mwakidenis1/icons/university-of-oxford",
+			"company": "Meru University",
+			"companyUrl": "https://must.ac.ke/",
+			"companyLogo": "",
 			"jobTitle": "Intern",
 			"datesWorked": "June 2013 - September 2013",
 			"responsibilities": "Worked on developing a Java application which would calculate the most effective mg of antimalarial drug, per kg or patient body weight, to prevent vaccine resistance building up. Involved dealing with millions of patient records, which were often in varying formats and units.",
@@ -196,8 +196,8 @@
 					"description": ""
 				},
 				{
-					"name": "Oxford UOTC",
-					"logo": "https://pixelflare.cc/mwakidenis1/icons/oxford-uni-otc",
+					"name": "Meru University",
+					"logo": "",
 					"description": ""
 				},
 				{
