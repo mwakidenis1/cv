@@ -20,7 +20,7 @@
 		},
 		{
 			stat: '1M+ lines of code written',
-			source: 'https://codestats.net/users/alicia'
+			source: 'https://codestats.net/users/mwakidenis1'
 		},
 		{
 			stat: '1M+ annual unique users across my websites',
@@ -124,7 +124,7 @@
 			name: 'Dashy',
 			description: 'Control panel for self-hosting',
 			tech: 'Vue',
-			logo: 'https://pixelflare.cc/alicia/logo/dashy/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/dashy/w128',
 			stars: '25k',
 			repo: 'mwakidenis1/dashy',
 			web: 'https://dashy.to'
@@ -133,7 +133,7 @@
 			name: 'Web-Check',
 			description: 'All-in-one OSINT and security scanner',
 			tech: 'React',
-			logo: 'https://pixelflare.cc/alicia/logo/web-check/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/web-check/w128',
 			stars: '30k',
 			repo: 'mwakidenis1/web-check',
 			web: 'https://web-check.xyz'
@@ -142,7 +142,7 @@
 			name: 'Digital Defense',
 			description: 'Ultimate checklist of online security tips',
 			tech: 'Solid',
-			logo: 'https://pixelflare.cc/alicia/logo/digital-defense/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/digital-defense/w128',
 			stars: '20k',
 			repo: 'mwakidenis1/personal-security-checklist',
 			web: 'https://digital-defense.io'
@@ -151,7 +151,7 @@
 			name: 'Awesome Privacy',
 			description: 'Curated list of verified privacy-respecting services',
 			tech: 'Astro',
-			logo: 'https://pixelflare.cc/alicia/logo/awesome-privacy/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/awesome-privacy/w128',
 			stars: '10k',
 			repo: 'mwakidenis1/awesome-privacy',
 			web: 'https://awesome-privacy.xyz'
@@ -160,7 +160,7 @@
 			name: 'AdGuardian Term',
 			description: 'Real-time traffic monitoring',
 			tech: 'Rust',
-			logo: 'https://pixelflare.cc/alicia/logo/adguardian/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/adguardian/w128',
 			stars: '1k',
 			repo: 'mwakidenis1/AdGuardian-Term',
 			web: 'https://adguardian.as93.net'
@@ -169,7 +169,7 @@
 			name: 'Portainer Templates',
 			description: 'Over 500 1-click Docker apps',
 			tech: 'Python',
-			logo: 'https://pixelflare.cc/alicia/logo/portainer-templates/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/portainer-templates/w128',
 			stars: '2k',
 			repo: 'mwakidenis1/portainer-templates',
 			web: 'https://portainer-templates.as93.net'
@@ -178,7 +178,7 @@
 			name: 'Domain Locker',
 			description: 'Complete domain name management suite',
 			tech: 'Angular',
-			logo: 'https://pixelflare.cc/alicia/logo/domain-locker/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/domain-locker/w128',
 			stars: '1k',
 			repo: 'mwakidenis1/domain-locker',
 			web: 'https://domain-locker.com'
@@ -187,7 +187,7 @@
 			name: 'Networking Toolbox',
 			description: 'Advanced network tools and utilities',
 			tech: 'Svelte',
-			logo: 'https://pixelflare.cc/alicia/logo/networking-toolbox-2/w128',
+			logo: 'https://pixelflare.cc/mwakidenis1/logo/networking-toolbox-2/w128',
 			stars: '2k',
 			repo: 'mwakidenis1/networking-toolbox',
 			web: 'https://networkingtoolbox.net'
@@ -427,4 +427,5 @@
 		font-size: 0.8rem;
 	}
 </style>
+
 
