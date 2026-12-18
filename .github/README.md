@@ -5,7 +5,7 @@
 <br />
 <i>A website (Svelte) and PDF (generated from HTML, no LaTeX required)</i>
 <br />
-<b>🌐 <a href="https://cv.mwakidenis.pages.dev/">cv.mwakidenis.pages.dev</a> | 📄 <a href="https://cv.mwakidenis.pages.dev/download"><code>KAARIA-DENIS-MWAKI-CV.pdf</code></a></b> <br />
+<b>🌐 <a href="https://mwakidenis1.github.io/cv/">mwakidenis1.github.io/cv</a> | 📄 <a href="https://mwakidenis1.github.io/cv/download"><code>KAARIA-DENIS-MWAKI-CV.pdf</code></a></b> <br />
 </p>
 
 ---
@@ -31,7 +31,7 @@ I did it this way so that I don't need to f\*\*k around with Microsoft Word or i
 ## About
 
 The resume content is defined in [`resume.yml`](resume.yml) following the [jsonresume.org](https://jsonresume.org/) standard, and validated against [`schema.json`](schema.json).
-A SvelteKit website is generated from that data and deployed as a static site at [cv.mwakidenis.pages.dev](https://cv.mwakidenis.pages.dev).
+A SvelteKit website is generated from that data and deployed as a static site at [mwakidenis1.github.io/cv](https://mwakidenis1.github.io/cv).
 A print-ready PDF is produced from HTML (no LaTeX required) using the self-contained HTML previewer at [`cv.html`](cv.html), which prints directly to PDF through the browser.
 
 Why? ...Because why spend 30 minutes writing your CV, when you could spend 30 hours automating it, obviously!
@@ -45,7 +45,7 @@ Why? ...Because why spend 30 minutes writing your CV, when you could spend 30 ho
 2. Update [`resume.yml`](resume.yml) with your own content
 3. Create [a tag](.github/workflows/tag.yml), or trigger the GH Actions workflow
 4. ....and a PDF and website get magically generated
-5. View the PDF in the [Releases](https://github.com/mwakidenis1/cv/releases) tab, or the website at [cv.mwakidenis.pages.dev](https://cv.mwakidenis.pages.dev)
+5. View the PDF in the [Releases](https://github.com/mwakidenis1/cv/releases) tab, or the website at [mwakidenis1.github.io/cv](https://mwakidenis1.github.io/cv)
 
 ---
 
@@ -141,7 +141,7 @@ Cloudflare Pages serves from the root domain, so `paths.base` is empty (`''`).
 
 1. Build locally with `GITHUB_PAGES` unset (or `false`): `cd web && npm run build`
 2. Deploy the output folder: `npx wrangler pages deploy web/build --project-name=cv --branch=main`
-3. Your site goes live at **https://cv.mwakidenis.pages.dev/**.
+3. Your site goes live at **https://mwakidenis1.github.io/cv/**.
 
 ### Standalone HTML (no build required)
 

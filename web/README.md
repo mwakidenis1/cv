@@ -2,7 +2,7 @@
 
 > Interactive web version of my CV built with SvelteKit. Shows experience, skills, projects, and achievements in a nice format with navigation between sections. No LaTeX required — PDF is generated from HTML in the browser.
 
-This app is deployed to [cv.mwakidenis.pages.dev](https://cv.mwakidenis.pages.dev/).
+This app is deployed to [mwakidenis1.github.io/cv](https://mwakidenis1.github.io/cv/).
 And the code is in the [`web/`](https://github.com/mwakidenis1/cv/tree/main/web) folder of my [cv repo](https://github.com/mwakidenis1/cv).
 
 ## Quick Start
