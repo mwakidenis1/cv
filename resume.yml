@@ -59,6 +59,7 @@ work:
   endDate: Present
   location: Remote
   highlights:
+  - Trained and evaluated AI models by curating, labeling, and validating high-quality training data across multiple domains.
   - Built and maintained full-stack web applications serving production traffic across multiple clients.
   - Designed REST APIs and integrated third-party services for scalable backend systems.
   - Collaborated remotely with cross-functional teams to ship features on agile sprints.
