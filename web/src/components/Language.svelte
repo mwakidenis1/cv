@@ -65,7 +65,7 @@
 		rust: { name: 'Rust', color: 'e86243', icon: 'rust' },
 		scala: { name: 'Scala', color: 'DC322F', icon: 'scala' },
 		shell: { name: 'Shell', color: '4EAA25', icon: 'gnubash' },
-		svelte: { name: 'Svelte', color: 'ff3e00', icon: 'svelte' },
+		svelte: { name: 'Svelte', color: '7aa2c7', icon: 'svelte' },
 		solid: { name: 'Solid', color: '2C4F7C', icon: 'solid' },
 		swift: { name: 'Swift', color: 'F05138', icon: 'swift' },
 		typescript: { name: 'TypeScript', color: '3178C6', icon: 'typescript' },
