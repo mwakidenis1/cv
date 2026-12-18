@@ -43,7 +43,13 @@ jobs:
       - name: Copy standalone HTML files and disable Jekyll
         run: |
           cp cv.html cv-html-pdf-app.html web/build/
+          cp web/static/.nojekyll web/build/.nojekyll
           touch web/build/.nojekyll
+
+      - name: Verify build output
+        run: |
+          ls -la web/build
+          test -f web/build/index.html || (echo "ERROR: web/build/index.html not found"; exit 1)
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
