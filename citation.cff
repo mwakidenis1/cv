@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - given-names: "Denis"
+    family-names: "Kaaria"
+    email: "mwakidenice@gmail.com"
+    affiliation: "Meru University of Science and Technology"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+title: "CV - KAARIA DENIS MWAKI"
+version: "1.0.0"
+doi: ""
+date-released: 2026-12-18
+url: "https://github.com/mwakidenis1/cv"
+repository-code: "https://github.com/mwakidenis1/cv"
+abstract: "A personal CV/resume built with Svelte, LaTeX, and GitHub Pages. Includes a SvelteKit website, LaTeX-generated PDF, and HTML editor for viewing and downloading the CV."
+keywords:
+  - cv
+  - resume
+  - svelte
+  - latex
+  - github-pages
+  - developer-portfolio
+license: MIT
+repository-code: "https://github.com/mwakidenis1/cv"
