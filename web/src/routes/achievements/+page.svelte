@@ -40,7 +40,7 @@
 			source: 'https://github.com/mwakidenis1?tab=repositories&q=&type=&language=&sort=stargazers'
 		},
 		{
-			stat: 'Ranked num 1 female open source contributor worldwide',
+			stat: 'Ranked num 1 open source contributor worldwide',
 			source: 'https://gitstar-ranking.com/mwakidenis1'
 		}
 		// {
