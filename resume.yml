@@ -25,7 +25,7 @@ education:
   studyType: BSc
   startDate: ''
   endDate: ''
-  score: 1st Class Honors. Winner of Best Final Year Project Prize. President of Computing Society.
+  score: Second Class Honors Upper Division. Winner of Best Final Year Project Prize. President of Computing Society.
 work:
 - name: loveholidays
   position: Staff Software Engineer
@@ -74,7 +74,7 @@ work:
   highlights:
   - Acted as engineering lead on high-impact React Native projects including
     Shell Recharge, driving delivery from design to deployment across platforms.
-  - Built a performant, scalable component library from scratch for a UK fintech
+  - Built a performant, scalable component library from scratch for a     Nairobi fintech
     startup, establishing strong frontend architecture and design consistency.
   - Delivered a full-stack IoT dashboard for Machine Max, visualizing real-time
     CO2 and idling metrics from edge devices (Raspberry Pi + cloud stack).
@@ -159,13 +159,13 @@ achievements:
     source: 'https://stackoverflow.com/users/979052/kaaria-denis-mwaki'
 
 awards:
-- title: Open UK Honours List (2025)
+- title: Open Source Honours List (2025)
   summary: Recognised for outstanding contributions to the tech and open-source sector
   source: 'https://openuk.uk/honours/'
 - title: GitHub Accelerator Alumni
   summary: Selected among 10 developers (Microsoft M12 partnership) to launch AI-security tooling
   source: 'https://accelerator.github.com/'
-- title: Open UK Honours List (2024)
+- title: Open Source Honours List (2024)
   summary: Honoured for leadership and impact in open-source communities
   source: 'https://openuk.uk/community/openuk-honours-lists/2024-honours-list'
 - title: Best Comp Sci Project
