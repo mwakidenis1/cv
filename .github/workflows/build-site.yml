@@ -180,7 +180,7 @@ jobs:
           publish_branch: website
           publish_dir: ./website/
           user_name: 'liss-bot'
-          user_email: 'alicia-gh-bot@mail.as93.net'
+          user_email: 'mwakidenis1-gh-bot@mail.mwakidenis.pages.dev'
           commit_message: |
             ðŸª Deploy website from ${{ github.sha }}
             
@@ -219,4 +219,5 @@ jobs:
               repo: context.repo.repo,
               body: message
             })
+
 
