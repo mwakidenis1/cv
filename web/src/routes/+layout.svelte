@@ -64,7 +64,7 @@
 		{ name: 'GitHub', url: 'https://github.com/mwakidenis1', icon: 'fa-github', color: '#333' },
 		{
 			name: 'Twitter',
-			url: 'https://twitter.com/lissy_sykes',
+			url: 'https://twitter.com/mwakidenis1',
 			icon: 'fa-twitter',
 			color: '#1DA1F2'
 		},
@@ -216,5 +216,6 @@
 		}
 	}
 </style>
+
 
 
