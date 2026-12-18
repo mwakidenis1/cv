@@ -1,3 +1,0 @@
-feat: replace non-owned projects with skip-to-content and remove pink colors
-
-achievements page now shows "Skip to content" link instead of flagship projects the user does not own (Dashy, Web-Check, Digital Defense, Awesome Privacy, AdGuardian Term, Portainer Templates, Domain Locker, Networking Toolbox). Replaced remaining pink #ff3e00 with pale dark blue #7aa2c7 in Svelte language color and svelte-logo.svg.
