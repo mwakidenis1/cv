@@ -1,0 +1,3 @@
+feat: revert header tab to unhighlighted original layout
+
+Removed pale dark blue header-tab section and restored original unhighlighted header reading "CV: KAARIA DENIS MWAKI", "Principal Engineer", then profile image, socials, nav links, download button, view code link, and send message. Removed unused header-tab CSS rules.

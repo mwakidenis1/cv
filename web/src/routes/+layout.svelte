@@ -107,15 +107,8 @@
 <div class="app">
 	<aside>
 		<div class="aside-inner">
-			<div class="header-tab">
-				<a href={base} class="no-underline"><h1 class="header-name">KAARIA DENIS MWAKI</h1></a>
-				<div class="header-contact">
-					<span class="contact-item"><i class="fa-solid fa-envelope"></i> mwakidenice@gmail.com</span>
-					<span class="contact-item"><i class="fa-solid fa-globe"></i> github.com/mwakidenis1</span>
-					<span class="contact-item"><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</span>
-				</div>
-				<p class="header-tagline">I help organisations turn complex technical challenges into simple, scalable solutions that make a real impact.</p>
-			</div>
+			<a href={base} class="no-underline"><h1>CV: KAARIA DENIS MWAKI</h1></a>
+			<h2 class="job-title">Principal Engineer</h2>
 			<img class="profile-picture" width="300" src="https://github.com/mwakidenis1.png" alt="KAARIA DENIS MWAKI" />
 			<ul class="socials">
 				{#each socials as { name, url, icon, color }}
@@ -224,46 +217,8 @@
 		}
 	}
 
-	.header-tab {
-		background: #bcd4e6;
-		padding: 1rem;
-		margin-bottom: 1rem;
-		text-align: center;
-		border-radius: var(--button-radius);
-		width: 100%;
-		box-sizing: border-box;
-	}
-
-	.header-name {
-		margin: 0 0 0.75rem 0;
-		font-size: 1.75rem;
-		color: var(--text-color);
-	}
-
-	.header-contact {
-		display: flex;
-		justify-content: center;
-		gap: 1.25rem;
-		flex-wrap: wrap;
-		font-size: 0.9rem;
-	}
-
-	.contact-item {
-		display: flex;
-		align-items: center;
-		gap: 0.35rem;
-		color: var(--text-color-dim);
-	}
-
 	.contact-item i {
 		color: var(--primary);
-	}
-
-	.header-tagline {
-		margin: 0.75rem 0 0 0;
-		font-size: 0.95rem;
-		color: var(--text-color);
-		font-style: italic;
 	}
 </style>
 
