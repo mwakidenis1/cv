@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { browser } from '$app/environment';
+	import { base } from '$app/paths';
 	import { onMount, type Snippet } from 'svelte';
 	import { page } from '$app/state';
 	import { onNavigate } from '$app/navigation';
@@ -34,7 +35,7 @@
 		month: 'long'
 	}).format(lookingForJobDates.start);
 	const isSeekingOpportunities = currentDate <= lookingForJobDates.end;
-	const pagesToShowBanner = ['/', '/achievements', '/skills', '/experience'];
+	const pagesToShowBanner = [base, base + '/achievements', base + '/skills', base + '/experience'];
 
 	function handleScroll() {
 		if (header && main) {
@@ -90,10 +91,10 @@
 	];
 
 	const navLinks = [
-		{ name: 'Intro', url: '/intro', icon: 'fa-address-card' },
-		{ name: 'Experience', url: '/experience', icon: 'fa-briefcase' },
-		{ name: 'Achievements', url: '/achievements', icon: 'fa-star' },
-		{ name: 'Skills', url: '/skills', icon: 'fa-code' }
+		{ name: 'Intro', url: base + '/intro', icon: 'fa-address-card' },
+		{ name: 'Experience', url: base + '/experience', icon: 'fa-briefcase' },
+		{ name: 'Achievements', url: base + '/achievements', icon: 'fa-star' },
+		{ name: 'Skills', url: base + '/skills', icon: 'fa-code' }
 	];
 
 	const headerLinks = [
@@ -106,9 +107,9 @@
 <div class="app">
 	<aside>
 		<div class="aside-inner">
-			<a href="/" class="no-underline"><h1>CV: KAARIA DENIS MWAKI</h1></a>
+			<a href={base} class="no-underline"><h1>CV: KAARIA DENIS MWAKI</h1></a>
 			<h2 class="job-title">Principal Engineer</h2>
-			<img class="profile-picture" width="300" src="/profile-picture.jpg" alt="KAARIA DENIS MWAKI" />
+			<img class="profile-picture" width="300" src={base + '/profile-picture.jpg'} alt="KAARIA DENIS MWAKI" />
 			<ul class="socials">
 				{#each socials as { name, url, icon, color }}
 					<li style="--hover-color: {color}">
@@ -128,9 +129,9 @@
 							</a>
 						</li>
 					{/each}
-					{#if path !== '/'}
+					{#if path !== base}
 						<li>
-							<a href="/" class="no-underline">
+							<a href={base} class="no-underline">
 								<i class="nav-icon fa-solid fa-home"></i>
 								Home
 							</a>
@@ -138,7 +139,7 @@
 					{/if}
 				</ul>
 			</nav>
-			<a href="/download" class="no-underline">
+			<a href={base + '/download'} class="no-underline">
 				<button class="download-btn">
 					<i class="fa-solid fa-file-arrow-down"></i>
 					Download CV
@@ -149,7 +150,7 @@
 			</a>
 		</div>
 		<div class="aside-bottom">
-			<a class="get-in-touch" href="/contact">
+			<a class="get-in-touch" href={base + '/contact'}>
 				<i class="fa-solid fa-paper-plane"></i>
 				Send me a Message
 			</a>
@@ -180,12 +181,12 @@
 						<strong>As of {startDateFormatted}, I am actively seeking new opportunities!</strong>
 						<br />
 						Read my
-						<a href="/intro">full bio</a>
+						<a href={base + '/intro'}>full bio</a>
 						to learn more about me, and if you think I could be a good fit for your team, please
-						<a href="/contact">get in touch</a>
+						<a href={base + '/contact'}>get in touch</a>
 						.
 					</p>
-					<a href="/ideal-role" class="small-btn no-underline">
+					<a href={base + '/ideal-role'} class="small-btn no-underline">
 						<i class="fa-solid fa-bullseye-arrow"></i>
 						View Ideal Role
 						<i class="fa-solid fa-arrow-right"></i>

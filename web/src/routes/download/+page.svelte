@@ -1,5 +1,6 @@
 ﻿<script lang="ts">
 	import { onMount } from 'svelte';
+	import { base } from '$app/paths';
 	import { browser } from '$app/environment';
 
 	let loading = $state(true);
@@ -67,7 +68,7 @@
 					Visit the releases page directly
 				</a>
 			</li>
-			<li><a href="/">Return to the CV website</a></li>
+			<li><a href={base}>Return to the CV website</a></li>
 		</ul>
 	</div>
 {/if}
