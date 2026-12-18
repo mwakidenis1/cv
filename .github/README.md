@@ -1,4 +1,4 @@
-﻿<h1 align="center">Kaaria Denis Mwaki — CV</h1>
+<h1 align="center">Kaaria Denis Mwaki — CV</h1>
 <p align="center">
 <a href="https://github.com/mwakidenis1/cv"><img src="logo.png" width="48" /><br /></a>
 <i>This repo contains the source for my personal CV</i>

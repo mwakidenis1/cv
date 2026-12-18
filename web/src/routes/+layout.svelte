@@ -1,4 +1,4 @@
-﻿<script lang="ts">
+<script lang="ts">
 	import { browser } from '$app/environment';
 	import { onMount, type Snippet } from 'svelte';
 	import { page } from '$app/state';

@@ -1,4 +1,4 @@
-﻿# Pushes the contents of the repo to the Codeberg mirror
+# Pushes the contents of the repo to the Codeberg mirror
 name: ðŸªž Mirror
 on:
   workflow_dispatch:

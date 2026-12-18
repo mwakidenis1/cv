@@ -1,4 +1,4 @@
-﻿{
+{
 	"title": "KAARIA DENIS MWAKI",
 	"description": "",
 	"source": "https://github.com/mwakidenis1/my-website",
@@ -37,7 +37,6 @@
 		{
 			"label": "Mastodon",
 			"url": "https://raw.githubusercontent.com/mwakidenis1/feeds/main/mastodon.atom"
-		},
 		}
 	],
 	"workExperience": [

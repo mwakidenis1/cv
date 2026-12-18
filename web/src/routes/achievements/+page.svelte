@@ -1,4 +1,4 @@
-﻿<script lang="ts">
+<script lang="ts">
 	import Language from '../../components/Language.svelte';
 
 	const stats = [

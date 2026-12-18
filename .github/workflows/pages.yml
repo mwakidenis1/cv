@@ -30,6 +30,10 @@ jobs:
         working-directory: web
         run: npm install
 
+      - name: Sync svelte-kit types
+        working-directory: web
+        run: npx svelte-kit sync
+
       - name: Build static site
         working-directory: web
         run: npm run build
