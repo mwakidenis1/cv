@@ -162,38 +162,6 @@ awards:
   source: 'https://oxon.bcs.org/2016/06/27/annual-student-prizes-2016/'
 
 projects:
-- name: 'Dashy'
-  description: 'Self-hosted dashboard deployed on 500k+ servers worldwide, driving adoption in enterprise and open-source communities'
-  github: 'mwakidenis1/dashy'
-  url: 'https://dashy.to'
-  language: 'Vue'
-  stars: '20k'
-- name: 'Web-Check'
-  description: 'OSINT website scanner, with 100k MAU, widely used by security researchers and enterprises'
-  github: 'mwakidenis1/web-check'
-  url: 'https://web-check.xyz'
-  language: 'React'
-  stars: '25k'
-- name: 'AdGuardian'
-  description: 'Rust-based CLI dashboard, for DNS and traffic monitoring in the terminal'
-  github: 'mwakidenis1/AdGuardian-Term'
-  url: 'https://adguardian.as93.net/'
-  language: 'Rust'
-  stars: '1k'
-- name: 'Digital Defense'
-  description: 'Personal security assessment platform with 100k+ users, driving awareness of digital safety'
-  github: 'mwakidenis1/personal-security-checklist'
-  url: 'https://digital-defense.io/'
-  language: 'Qwik'
-  stars: '18k'
-- name: 'Domain Locker'
-  description: 'Comprehensive domain management and security platform'
-  github: 'mwakidenis1/domain-locker'
-  url: 'https://domain-locker.com/'
-  language: 'Angular'
-  stars: '300'
-
-
 
 
 
