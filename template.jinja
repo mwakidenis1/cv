@@ -138,21 +138,6 @@
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Achievements Statistics
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-{% if achievements %}
-\cvsection{Stats}
-\vspace{0.5mm}
-\begin{cvachievements}
-\setlength{\itemsep}{0mm}
-{%- for ach in achievements %}
-  \item { {{ ach.text | markdown_to_latex | safe }}{% if ach.source %} \href{ {{ ach.source | latex_escape }} }{\scriptsize\color{lightgray}\faLink}{% endif %} }
-{%- endfor %}
-\end{cvachievements}
-{%- endif %}
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Awards
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 {% if awards %}
