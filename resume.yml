@@ -27,20 +27,6 @@ education:
   endDate: ''
   score: Second Class Honors Upper Division. Winner of Best Final Year Project Prize. President of Computing Society.
 work:
-- name: loveholidays
-  position: Staff Software Engineer
-  startDate: 2024-11
-  endDate: Present
-  location: Remote
-  highlights:
-  - Spearheaded accessibility strategy ahead of European Accessibility Act,
-    building site-wide scanning and reporting platform, and then coordinating
-    remediation across 6 teams.
-  - Strengthened infrastructure and reliability through Kubernetes/Terraform
-    and vendor collaboration (Fastly, DataDome).
-  - Served as learning champion, establishing resources, learning pathways and
-    fostering continuous upskilling and mentorship across the engineering department.
-
 - name: AND Digital
   position: Principal Engineer
   startDate: 2022-08
