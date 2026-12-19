@@ -31,7 +31,7 @@ def compile_latex(input_tex: str, output_pdf: str, timeout: int = 60) -> None:
 
         # Change to the directory containing the input .tex file
         compile_cmd = ['xelatex', '-interaction=nonstopmode', os.path.basename(input_tex)]
-        result = subprocess.run(compile_cmd, check=True, capture_output=True, text=True, timeout=timeout, cwd=input_dir)
+        result = subprocess.run(compile_cmd, capture_output=True, text=True, timeout=timeout, cwd=input_dir)
 
         if result.returncode == 0:
             logger.info("Compilation successful.")
@@ -47,9 +47,6 @@ def compile_latex(input_tex: str, output_pdf: str, timeout: int = 60) -> None:
             print(f"{Fore.RED}❌ Error: Compilation failed.")
             print(result.stdout)
             print(result.stderr)
-    except subprocess.CalledProcessError as e:
-        logger.error(f"Compilation failed: {e}")
-        print(f"{Fore.RED}❌ Error: Compilation failed: {e}")
     except subprocess.TimeoutExpired as e:
         logger.error("Compilation process timed out.")
         print(f"{Fore.RED}❌ Error: Compilation process timed out.")
