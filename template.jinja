@@ -3,13 +3,13 @@
 % {{ basics.name | latex_escape }} CV - Generated from YAML data
 % Source: https://github.com/mwakidenis1/cv
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Configuration
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Themes: Awesome-CV
 \documentclass[]{resume-format}
 \usepackage{textcomp}
-%%% Override a directory location for fonts(default: 'fonts/')
+%% Override a directory location for fonts(default: 'fonts/')
 \fontdir[fonts/]
 
 %%% Configure a directory location for sections
@@ -21,23 +21,22 @@
 %% Color for highlight
 % Define your custom color if you don't like awesome colors
 \colorlet{awesome}{awesome-red}
-%\definecolor{awesome}{HTML}{CA63A8}
+%definecolor{awesome}{HTML}{CA63A8}
 %% Colors for text
-%\definecolor{darktext}{HTML}{414141}
-%\definecolor{text}{HTML}{414141}
-%\definecolor{graytext}{HTML}{414141}
-%\definecolor{lighttext}{HTML}{414141}
+%definecolor{darktext}{HTML}{414141}
+%definecolor{text}{HTML}{414141}
+%definecolor{graytext}{HTML}{414141}
+%definecolor{lighttext}{HTML}{414141}
 
 %%% Override a separator for social informations in header(default: ' | ')
 %\headersocialsep[\quad\textbar\quad]
 \begin{document}
-%
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Profile
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\setlength\fboxsep{10pt}%
+\setlength\fboxsep{10pt}
 
 \begingroup
   \hypersetup{
@@ -47,19 +46,19 @@
     citecolor=white,
     pdfborder={0 0 0},
     pdftitle   = {CV: {{ basics.name | latex_escape }}},
-    pdfauthor  = {{ "{" }}{{ basics.name | latex_escape }}{{ "}" }},
+    pdfauthor  = {{ "}" }}{{ basics.name | latex_escape }}{{ "}" }},
     pdfsubject = {Curriculum Vitae},
     pdfkeywords= {principal engineer, software engineering, CV, resume, {{ basics.name | latex_escape }}},
     pdfcreator = {LaTeX with XeTeX},
     pdfproducer = {XeTeX},
     pdflang = {en-GB},
     pdfcreationdate = {D:20120901162042+01'00'},
-    pdfmoddate = {{ "{" }}{{ compilation_timestamp }}{{ "}" }},
+    pdfmoddate = {{ "}" }}{{ compilation_timestamp }}{{ "}" }},
     pdfdisplaydoctitle = true
   }%
 
 \noindent
-\roundedheaderbox{headerbg}{
+roundedheaderbox{headerbg}{
   \color{white} %
   \begin{center} %
     \headerfirstnamestyle{ {{ basics.name.split(' ')[0] | latex_escape }} } %
@@ -75,18 +74,21 @@
 \vspace{0mm} %
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Personal Statement
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 {% if personal_statement %}
 \begin{cvpersonalstatement}
   \item { {{ personal_statement | latex_escape }} }
 \end{cvpersonalstatement}
 {% endif %}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Experience
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 {% if work %}
 \cvsection{Experience}
 \begin{cventries}
@@ -106,9 +108,10 @@
 {% endif %}
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Education
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 {% if education %}
 \cvsection{Education}
 \begin{cventries}
@@ -123,9 +126,11 @@
 \end{cventries}
 {% endif %}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Skills
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 {% if skills %}
 \cvsection{Skills}
 \vspace{0.5mm}  % match Stats/Awards
@@ -137,23 +142,10 @@
 {% endif %}
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Awards
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-{% if awards %}
-\cvsection{Awards}
-\vspace{0.5mm}
-\begin{cvachievements}
-\setlength{\itemsep}{0mm}
-{%- for award in awards %}
-  \item { \textbf{ {{ award.title   | latex_escape }} } - {{ award.summary | latex_escape }}{% if award.source %} \href{ {{ award.source | latex_escape }} }{\scriptsize\color{lightgray}\faLink}{% endif %} }
-{%- endfor %}
-\end{cvachievements}
-{% endif %}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Projects
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 {% if projects %}
 \cvsection{Projects}
 \vspace{0.5mm}
@@ -169,9 +161,10 @@
 {% endif %}
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Footer
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \vspace{5mm}
 \begin{center}
     \tiny\color{lightgray}
@@ -181,6 +174,5 @@
     \href{https://mwakidenis.pages.dev}{ {{ basics.name | latex_escape }} } {\the\year}
 \end{center}
 \ 
+
 \end{document}
-
-

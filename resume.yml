@@ -26,50 +26,6 @@ education:
   startDate: ''
   endDate: ''
   score: Second Class Honors Upper Division. Winner of Best Final Year Project Prize. President of Computing Society.
-work:
-- name: AND Digital
-  position: Principal Engineer
-  startDate: 2022-08
-  endDate: 2024-10
-  location: Remote
-  highlights:
-  - Led architecture and development for a high-scale white-labelled mobile app for Frasers Group, achieving 1M+ downloads and a 4.8/5 rating on app stores (React Native).
-  - Delivered strategic technical leadership across multiple client projects including Lloyds Bank and International SOS, driving large-scale migrations to modern, maintainable stacks.
-  - Mentored and upskilled a team of 8–12 engineers through structured mini-projects, paired programming, and technical coaching, fostering a high-growth culture.
-  - Established and hosted a bi-weekly engineering guild attended by 40+ engineers, sharing best practices in performance, accessibility, testing, and architecture.
-  - Acted as a bridge between delivery and engineering excellence, ensuring long-term code quality and platform resilience without compromising speed.
-
-- name: Terac
-  position: Fullstack Developer
-  startDate: 2026-01
-  endDate: Present
-  location: Remote
-  highlights:
-  - Trained and evaluated AI models by curating, labeling, and validating high-quality training data across multiple domains.
-  - Built and maintained full-stack web applications serving production traffic across multiple clients.
-  - Designed REST APIs and integrated third-party services for scalable backend systems.
-  - Collaborated remotely with cross-functional teams to ship features on agile sprints.
-
-- name: Independent
-  position: Fullstack Developer
-  startDate: 2022-01
-  endDate: Present
-  location: Remote
-  highlights:
-  - Built responsive full-stack websites using React, TypeScript, Next.js, and Node.js for private clients.
-  - Authored zero-dependency utilities and automated CI/CD workflows using GitHub Actions and Cloudflare Workers.
-  - Published open-source tools on GitHub (@mwakidenis1) and npm (@mwakidenis) with 1,700+ annual contributions.
-
-- name: Independent
-  position: Fullstack Developer (Tauri Desktop)
-  startDate: 2023-01
-  endDate: Present
-  location: Remote
-  highlights:
-  - Developed local-first desktop applications using Rust/Tauri with webview frontends.
-  - Authored ibuku, a local-first authoring and publishing studio for novelists featuring multi-strand timelines and living codexes.
-  - Shipped zero-dependency desktop utilities with automated CI/CD and GitHub Actions releases.
-
 skills:
 - name: Frontend
   keywords:
@@ -118,35 +74,6 @@ skills:
   - Redis
   - MySQL
   - MongoDB
-
-achievements:
-  - text: Top developer on GitHub worldwide
-    source: 'https://gitstar-ranking.com/mwakidenis1'
-  - text: 10M+ Docker downloads across my open-source projects
-    source: 'https://hub.docker.com/u/mwakidenis1'
-  - text: 10+ global hackathon wins, demonstrating rapid innovation
-    source: 'https://notes.mwakidenis.pages.dev/p/0s5s3uOtKj'
-  - text: 1M+ lines of code authored, maintainer of 100+ repos, powering 1M+ annual unique users
-    source: 'https://codestats.net/users/mwakidenis1'
-  - text: 10k+ subscribers on DEV.to blog demonstrating community impact and reach
-    source: 'https://dev.to/mwakidenis1'
-  - text: Top 1% contributor on StackOverflow
-    source: 'https://stackoverflow.com/users/979052/kaaria-denis-mwaki'
-
-awards:
-- title: Open Source Honours List (2025)
-  summary: Recognised for outstanding contributions to the tech and open-source sector
-  source: 'https://openuk.uk/honours/'
-- title: GitHub Accelerator Alumni
-  summary: Selected among 10 developers (Microsoft M12 partnership) to launch AI-security tooling
-  source: 'https://accelerator.github.com/'
-- title: Open Source Honours List (2024)
-  summary: Honoured for leadership and impact in open-source communities
-  source: 'https://openuk.uk/community/openuk-honours-lists/2024-honours-list'
-- title: Best Comp Sci Project
-  summary: Awarded by Meru University Computing Society
-  source: 'https://oxon.bcs.org/2016/06/27/annual-student-prizes-2016/'
-
 projects:
 - name: 'Meta Onion'
   description: 'Educational reverse-shell orchestration framework with Tor, Nginx proxy, and onion routing'
@@ -166,7 +93,3 @@ projects:
   url: 'https://github.com/mwakidenis1/CCS3301-Systems-Programming-Assignment'
   language: 'C#'
   stars: '16'
-
-
-
-
