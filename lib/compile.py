@@ -35,24 +35,32 @@ def compile_latex(input_tex: str, output_pdf: str, timeout: int = 60) -> None:
 
         if result.returncode == 0:
             logger.info("Compilation successful.")
-            # Ensure the output directory exists
-            if not os.path.exists(output_dir):
-                os.makedirs(output_dir)
-            # Move the generated PDF to the desired output path
-            compiled_pdf_path = os.path.join(input_dir, base_name)
-            os.rename(compiled_pdf_path, output_pdf)
+            _move_pdf(input_dir, output_dir, base_name, output_pdf)
             print(f"{Fore.GREEN}✅ Success: PDF generated at {output_pdf}")
         else:
             logger.error("Compilation failed with errors.")
             print(f"{Fore.RED}❌ Error: Compilation failed.")
             print(result.stdout)
             print(result.stderr)
+            # xelatex with -interaction=nonstopmode may still produce a PDF
+            compiled_pdf_path = os.path.join(input_dir, base_name)
+            if os.path.isfile(compiled_pdf_path):
+                logger.warning("PDF produced despite errors; moving to output path.")
+                _move_pdf(input_dir, output_dir, base_name, output_pdf)
+                print(f"{Fore.YELLOW}⚠️  Warning: PDF generated despite errors at {output_pdf}")
     except subprocess.TimeoutExpired as e:
         logger.error("Compilation process timed out.")
         print(f"{Fore.RED}❌ Error: Compilation process timed out.")
     except Exception as e:
         logger.error(f"Unexpected error: {e}")
         print(f"{Fore.RED}❌ Error: Unexpected error: {e}")
+
+def _move_pdf(input_dir: str, output_dir: str, base_name: str, output_pdf: str) -> None:
+    if not os.path.exists(output_dir):
+        os.makedirs(output_dir)
+    compiled_pdf_path = os.path.join(input_dir, base_name)
+    os.rename(compiled_pdf_path, output_pdf)
+
 
 def main():
     parser = argparse.ArgumentParser(description="Compile a LaTeX file into a PDF.")
