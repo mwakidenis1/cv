@@ -46,13 +46,14 @@ work:
   - Built responsive full-stack websites using React, TypeScript, Next.js, and Node.js for private clients.
   - Authored zero-dependency utilities and automated CI/CD workflows using GitHub Actions and Cloudflare Workers.
   - Published open-source tools on GitHub (@mwakidenis1) and npm (@mwakidenis) with 1,700+ annual contributions.
-- name: loggy3
-  position: Training AI Models
+- name: Loggy3
+  position: AI Computer-Use Data & Model Training Contributor
   startDate: 2026-10
   endDate: Present
   location: Remote
   highlights:
-  - Training AI models from October 2026 to present
+  - Recorded active computer-use sessions across skilled workflows—including programming, Excel, and CAD—to support training AI computer-use models.
+  - Maintained steady, authentic keyboard and mouse activity while following strict privacy, data-redaction, and pre-upload review practices.
 - name: Independent
   position: Independent Developer
   startDate: 2023-01
