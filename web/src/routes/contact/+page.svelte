@@ -44,7 +44,6 @@
 		,
 		<a href={base + '/experience'}>experience</a>
 		and
-		<a href={base + '/achievements'}>achievements</a>
 		pages to see if I align with what you're looking for. A shortened version of my CV in PDF format can
 		be downloaded
 		<a href={base + '/download'}>here</a>
