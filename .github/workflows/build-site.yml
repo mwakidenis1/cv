@@ -1,4 +1,4 @@
-name: ðŸª Make Site
+name: Make Site
 
 on:
   push:
@@ -50,7 +50,7 @@ jobs:
         run: |
           # Update package list only if cache miss
           if [ ! -f "/usr/bin/xelatex" ]; then
-            echo "ðŸ”„ Installing LaTeX packages..."
+            echo "Installing LaTeX packages..."
             # Use faster mirror and minimal packages
             sudo apt-get update -qq -o Acquire::Languages=none
             sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
@@ -61,7 +61,7 @@ jobs:
               && sudo apt-get clean \
               && sudo rm -rf /var/lib/apt/lists/*
           else
-            echo "âœ… LaTeX already cached and available"
+            echo "LaTeX already cached and available"
           fi
       - name: Install Python dependencies
         run: |
@@ -69,18 +69,18 @@ jobs:
       
       - name: Generate PDF
         run: |
-          echo "ðŸ”„ Generating PDF from CV data..."
+          echo "Generating PDF from CV data..."
           
           # Create output directory
           mkdir -p out
           
           # Generate LaTeX from template
           python lib/generate.py --resume resume.yml --template template.jinja --output tex/resume.tex
-          echo "âœ… LaTeX template generated successfully"
+          echo "LaTeX template generated successfully"
           
           # Compile LaTeX to PDF  
           python lib/compile.py --input tex/resume.tex --output out/KAARIA-DENIS-MWAKI-CV.pdf
-          echo "âœ… PDF generated successfully"
+          echo "PDF generated successfully"
           ls -la out/KAARIA-DENIS-MWAKI-CV.pdf
       
       - name: Upload CV PDF artifact
@@ -123,14 +123,14 @@ jobs:
         run: |
           cd web
           if [ -f "build/index.html" ]; then
-            echo "âœ… Static site built successfully"
+            echo "Static site built successfully"
             echo "Build directory contains:"
             ls -la build/ | head -15
             echo ""
             echo "Build size:"
             du -sh build/
           else
-            echo "âŒ Build failed - no index.html found in build directory"
+            echo "Build failed - no index.html found in build directory"
             exit 1
           fi
       
@@ -166,10 +166,10 @@ jobs:
           # Copy PDF with web-friendly filename if CV build succeeded
           if [ "${{ needs.build-cv.result }}" = "success" ] && [ -f "pdf/KAARIA-DENIS-MWAKI-CV.pdf" ]; then
             cp "pdf/KAARIA-DENIS-MWAKI-CV.pdf" "website/kaaria-denis-mwaki-cv.pdf"
-            echo "âœ… PDF copied to website build as kaaria-denis-mwaki-cv.pdf"
+            echo "PDF copied to website build as kaaria-denis-mwaki-cv.pdf"
             ls -lh website/kaaria-denis-mwaki-cv.pdf
           else
-            echo "âš ï¸  CV build failed or PDF not found, deploying website without PDF"
+            echo "CV build failed or PDF not found, deploying website without PDF"
           fi
       
       - name: Deploy to website branch
@@ -182,7 +182,7 @@ jobs:
           user_name: 'liss-bot'
           user_email: 'mwakidenis1-gh-bot@mail.mwakidenis.pages.dev'
           commit_message: |
-            ðŸª Deploy website from ${{ github.sha }}
+            Deploy website from ${{ github.sha }}
             
             Auto-generated from main branch
             Commit: ${{ github.event.head_commit.message }}
@@ -203,9 +203,9 @@ jobs:
             const cvStatus = '${{ needs.build-cv.result }}';
             const websiteStatus = '${{ needs.build-website.result }}';
             
-            let message = 'ðŸª Build completed!\n\n';
-            message += `- CV PDF: ${cvStatus === 'success' ? 'âœ… Generated successfully' : 'âŒ Failed to generate'}\n`;
-            message += `- Website: ${websiteStatus === 'success' ? 'âœ… Built successfully' : 'âŒ Failed to build'}\n\n`;
+            let message = 'Build completed!\n\n';
+            message += `- CV PDF: ${cvStatus === 'success' ? 'Generated successfully' : 'Failed to generate'}\n`;
+            message += `- Website: ${websiteStatus === 'success' ? 'Built successfully' : 'Failed to build'}\n\n`;
             
             if (cvStatus === 'success' && websiteStatus === 'success') {
               message += 'Both CV and website will be deployed when this PR is merged.';
