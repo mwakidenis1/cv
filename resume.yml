@@ -46,13 +46,19 @@ work:
   - Built responsive full-stack websites using React, TypeScript, Next.js, and Node.js for private clients.
   - Authored zero-dependency utilities and automated CI/CD workflows using GitHub Actions and Cloudflare Workers.
   - Published open-source tools on GitHub (@mwakidenis1) and npm (@mwakidenis) with 1,700+ annual contributions.
+- name: loggy3
+  position: Training AI Models
+  startDate: 2026-10
+  endDate: Present
+  location: Remote
+  highlights:
+  - Training AI models from October 2026 to present
 - name: Independent
-  position: Fullstack Developer (Tauri Desktop)
+  position: Independent Developer
   startDate: 2023-01
   endDate: Present
   location: Remote
   highlights:
-  - Developed local-first desktop applications using Rust/Tauri with webview frontends.
   - Authored ibuku, a local-first authoring and publishing studio for novelists featuring multi-strand timelines and living codexes.
   - Shipped zero-dependency desktop utilities with automated CI/CD and GitHub Actions releases.
 skills:
