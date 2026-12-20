@@ -2,7 +2,6 @@
 	import { base } from '$app/paths';
 	const navLinks = [
 		{ name: 'Experience', url: base + '/experience', icon: 'fa-briefcase' },
-		{ name: 'Achievements', url: base + '/achievements', icon: 'fa-star' },
 		{ name: 'Skills', url: base + '/skills', icon: 'fa-code' },
 		{ name: 'Contact', url: base + '/contact', icon: 'fa-paper-plane' }
 	];
