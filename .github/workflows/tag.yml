@@ -1,4 +1,4 @@
-name: 🏷️ Tag
+name: Tag
 
 on:
   workflow_dispatch:
@@ -18,19 +18,19 @@ jobs:
     outputs:
       new_tag: ${{ steps.create_new_tag.outputs.new_tag }}
     steps:
-      - name: 🛎️ Checkout Repository
+      - name: Checkout Repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: 🧪 Get Current Tag
+      - name: Get Current Tag
         id: get_current_tag
         run: |
           CURRENT_TAG=$(git describe --tags --abbrev=0 2>/dev/null || echo "0.0.0")
           echo "CURRENT_TAG=$CURRENT_TAG" >> $GITHUB_ENV
           echo "Current tag is $CURRENT_TAG"
 
-      - name: 📝 Determine New Tag
+      - name: Determine New Tag
         id: determine_new_tag
         run: |
           INPUT_TAG=${{ github.event.inputs.tag }}
@@ -46,7 +46,7 @@ jobs:
           echo "NEW_TAG=$NEW_TAG" >> $GITHUB_ENV
           echo "New tag is $NEW_TAG"
 
-      - name: ⚠️ Check Tag Validity
+      - name: Check Tag Validity
         id: check_tag_validity
         run: |
           CURRENT_TAG=${{ env.CURRENT_TAG }}
@@ -55,7 +55,7 @@ jobs:
             echo "::warning::The new tag $NEW_TAG is lower than the current tag $CURRENT_TAG"
           fi
       
-      - name: ❌ Ensure Tag Doesn't Already Exist
+      - name: Ensure Tag Doesn't Already Exist
         id: ensure_tag_doesnt_exist
         run: |
           NEW_TAG=${{ env.NEW_TAG }}
@@ -64,13 +64,13 @@ jobs:
             exit 1
           fi
 
-      - name: 🔑 Set Up Git User
+      - name: Set Up Git User
         run: |
           git config user.name "Liss-Bot"
           git config user.email "liss-bot@d0h.co"
           git config --global init.defaultBranch main
 
-      - name: 📦 Create New Tag
+      - name: Create New Tag
         id: create_new_tag
         run: |
           NEW_TAG=${{ env.NEW_TAG }}
@@ -78,16 +78,16 @@ jobs:
           git tag -a "$NEW_TAG" -m "$DESCRIPTION"
           echo "new_tag=$NEW_TAG" >> $GITHUB_OUTPUT
 
-      - name: 📄 Create Tag File
+      - name: Create Tag File
         run: echo $NEW_TAG > tag.txt
 
-      - name: ⬆️ Upload Tag Artifact
+      - name: Upload Tag Artifact
         uses: actions/upload-artifact@v4
         with:
           name: tag
           path: tag.txt
 
-      - name: 🚀 Push New Tag
+      - name: Push New Tag
         run: |
           if [ -n "${{ secrets.BOT_TOKEN }}" ]; then
             TOKEN=${{ secrets.BOT_TOKEN }}
