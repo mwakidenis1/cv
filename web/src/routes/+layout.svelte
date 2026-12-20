@@ -35,7 +35,7 @@
 		month: 'long'
 	}).format(lookingForJobDates.start);
 	const isSeekingOpportunities = currentDate <= lookingForJobDates.end;
-	const pagesToShowBanner = [base, base + '/achievements', base + '/skills', base + '/experience'];
+	const pagesToShowBanner = [base, base + '/skills', base + '/experience'];
 
 	function handleScroll() {
 		if (header && main) {
@@ -93,7 +93,6 @@
 	const navLinks = [
 		{ name: 'Intro', url: base + '/intro', icon: 'fa-address-card' },
 		{ name: 'Experience', url: base + '/experience', icon: 'fa-briefcase' },
-		{ name: 'Achievements', url: base + '/achievements', icon: 'fa-star' },
 		{ name: 'Skills', url: base + '/skills', icon: 'fa-code' }
 	];
 
