@@ -48,7 +48,7 @@
 
 <h1>Intro</h1>
 
-<h2>👋 Hey! I'm Denis</h2>
+<h2>Hey! I'm Denis</h2>
 
 {#each intro as paragraph}
 	<p>{paragraph}</p>
