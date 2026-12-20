@@ -166,7 +166,7 @@
 			font-weight: 500;
 			margin: 0.25rem 0 0 0;
 			&:before {
-				content: 'âœ“';
+				content: '*';
 				margin-right: 0.5rem;
 			}
 			.skill-desc {
