@@ -145,7 +145,7 @@ jobs:
     name: Deploy to Website Branch
     runs-on: ubuntu-latest
     needs: [build-cv, build-website]
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.build-website.result == 'success'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.build-website.result == 'success' && ${{ secrets.BOT_TOKEN != '' }}
     
     steps:
       - name: Download CV PDF artifact
