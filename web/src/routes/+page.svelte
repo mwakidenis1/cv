@@ -112,54 +112,6 @@
 		</a>
 	</section>
 
-	<section class="achievements">
-		<h2>Achievements</h2>
-		<ul>
-			{#each data.achievements || [] as achievement}
-				<li>
-					{achievement.text}
-					{#if achievement.source}
-						<a
-							href={achievement.source}
-							title={makeUrlretty(achievement.source)}
-							target="_blank"
-							rel="nofollow"
-						>
-							<i class="achievement-link fa-solid fa-link"></i>
-						</a>
-					{/if}
-				</li>
-			{/each}
-		</ul>
-		<a href={base + '/achievements'} class="small-btn no-underline">
-			<i class="nav-icon fa-solid fa-star"></i>
-			View All Achievements
-			<i class="fa-solid fa-arrow-right"></i>
-		</a>
-	</section>
-
-	<section class="achievements">
-		<h2>Awards</h2>
-		<ul>
-			{#each data.awards || [] as award}
-				<li>
-					<b>{award.title}</b>
-					-
-					<i>{award.summary}</i>
-					{#if award.source}
-						<a
-							href={award.source}
-							title={makeUrlretty(award.source)}
-							target="_blank"
-							rel="nofollow"
-						>
-							<i class="achievement-link fa-solid fa-link"></i>
-						</a>
-					{/if}
-				</li>
-			{/each}
-		</ul>
-	</section>
 </div>
 
 <style>
