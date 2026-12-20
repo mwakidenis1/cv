@@ -3,7 +3,7 @@
 	let emailVisible = $state(false);
 	const revealEmail = () => {
 		emailVisible = true;
-		navigator.clipboard.writeText('hello@mwakidenis.pages.dev');
+		navigator.clipboard.writeText('mwakidenice@gmail.com');
 	};
 </script>
 
@@ -20,7 +20,7 @@
 <p>
 	You can get in touch by dropping me an email
 	{#if emailVisible}
-		<a href="mailto:hello@mwakidenis.pages.dev">hello@mwakidenis.pages.dev</a>
+		<a href="mailto:mwakidenice@gmail.com">mwakidenice@gmail.com</a>
 	{:else}
 		<button
 			onclick={revealEmail}
