@@ -23,8 +23,8 @@
 			<span class="job-position">{job.position}</span>
 			<span class="job-at">at</span>
 			<span class="job-company">{job.company}</span>
+			<span class="job-dates">{job.datesWorked}</span>
 		</h2>
-		<p class="dates">{job.datesWorked}</p>
 
 		{#if job.responsibilities}
 			<p class="responsibilities">{job.responsibilities}</p>
@@ -73,8 +73,9 @@
 		h2 {
 			font-size: 1.2rem;
 			display: flex;
-			align-items: flex-start;
+			align-items: center;
 			gap: 0.5rem;
+			flex-wrap: wrap;
 			margin: 1rem 0 0 0;
 			img {
 				width: 2rem;
@@ -85,10 +86,11 @@
 		p {
 			margin: 0.5rem 0;
 		}
-		.dates {
+		.job-dates {
 			font-size: 0.8rem;
 			opacity: 0.8;
-			margin: -1rem 0 0 2.5rem;
+			margin-left: auto;
+			white-space: nowrap;
 		}
 		h3 {
 			font-size: 1rem;
