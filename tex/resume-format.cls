@@ -1,7 +1,7 @@
 ﻿%-------------------------------------------------------------------------------
 % Resume Class File (resume.cls)
 %-------------------------------------------------------------------------------
-% Licensed under MIT, â“’ 2025 KAARIA DENIS MWAKI <mwakidenis.pages.dev>
+% Licensed under MIT, (c) 2025 KAARIA DENIS MWAKI <mwakidenis.pages.dev>
 % Full source and usage docs at https://github.com/mwakidenis1/cv
 %-------------------------------------------------------------------------------
 % This LaTeX class file defines the structure and layout for resume and CV 
