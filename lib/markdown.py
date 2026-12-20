@@ -9,7 +9,7 @@ from datetime import datetime
 # Initialize colorama
 init(autoreset=True)
 
-print(f"{Fore.CYAN}➡️ Starting: Generating Markdown from resume.yml")
+print(f"{Fore.CYAN}>> Starting: Generating Markdown from resume.yml")
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
@@ -156,22 +156,22 @@ def main():
 
     if not os.path.isfile(input_yaml):
         logger.error(f"Input file not found: {input_yaml}")
-        print(f"{Fore.RED}❌ Error: Input file not found: {input_yaml}")
+        print(f"{Fore.RED}Error: Input file not found: {input_yaml}")
         return
 
     if not output_markdown.endswith('.md'):
         logger.error("Output file must have a .md extension")
-        print(f"{Fore.RED}❌ Error: Output file must have a .md extension")
+        print(f"{Fore.RED}Error: Output file must have a .md extension")
         return
 
     try:
         resume_data = load_yaml(input_yaml)
         markdown_content = generate_markdown(resume_data)
         write_markdown(output_markdown, markdown_content)
-        print(f"{Fore.GREEN}✅ Success: Markdown generated at {output_markdown}")
+        print(f"{Fore.GREEN}Success: Markdown generated at {output_markdown}")
     except Exception as e:
         logger.error(f"Failed to generate markdown: {e}")
-        print(f"{Fore.RED}❌ Error: Failed to generate markdown: {e}")
+        print(f"{Fore.RED}Error: Failed to generate markdown: {e}")
 
 if __name__ == '__main__':
     main()
