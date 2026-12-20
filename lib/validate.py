@@ -10,7 +10,7 @@ from colorama import init, Fore, Style
 # Initialize colorama
 init(autoreset=True)
 
-print(f"{Fore.CYAN}➡️ Starting: Validating YAML data and Jinja template")
+print(f"{Fore.CYAN}>> Starting: Validating YAML data and Jinja template")
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
@@ -98,42 +98,42 @@ def main():
     
     if not os.path.isfile(args.resume):
         logger.error(f"Resume file not found: {args.resume}")
-        print(f"{Fore.RED}❌ Error: Resume file not found: {args.resume}")
+        print(f"{Fore.RED}Error: Resume file not found: {args.resume}")
         return
     if not os.path.isfile(args.schema):
         logger.error(f"Schema file not found: {args.schema}")
-        print(f"{Fore.RED}❌ Error: Schema file not found: {args.schema}")
+        print(f"{Fore.RED}Error: Schema file not found: {args.schema}")
         return
     if not os.path.isfile(args.template):
         logger.error(f"Template file not found: {args.template}")
-        print(f"{Fore.RED}❌ Error: Template file not found: {args.template}")
+        print(f"{Fore.RED}Error: Template file not found: {args.template}")
         return
 
     try:
         yaml_data = load_yaml(args.resume)
     except Exception as e:
-        print(f"{Fore.RED}❌ Error loading YAML file: {e}")
+        print(f"{Fore.RED}Error loading YAML file: {e}")
         return
 
     try:
         schema = load_json(args.schema)
     except Exception as e:
-        print(f"{Fore.RED}❌ Error loading JSON schema file: {e}")
+        print(f"{Fore.RED}Error loading JSON schema file: {e}")
         return
 
     try:
         validate_yaml_against_schema(yaml_data, schema)
     except ValidationError:
-        print(f"{Fore.RED}❌ YAML data is invalid against the schema.")
+        print(f"{Fore.RED}YAML data is invalid against the schema.")
         return
 
     try:
         validate_jinja_template(args.template)
     except TemplateSyntaxError:
-        print(f"{Fore.RED}❌ Jinja template syntax is invalid.")
+        print(f"{Fore.RED}Jinja template syntax is invalid.")
         return
 
-    print(f"{Fore.GREEN}✅ All validations passed successfully.")
+    print(f"{Fore.GREEN}All validations passed successfully.")
 
 if __name__ == '__main__':
     main()
