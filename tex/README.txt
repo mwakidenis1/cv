@@ -41,4 +41,4 @@ For the web version, see the [`web/`](../web) directory and its README.
 ===============================================================================
                                 License Information
 ===============================================================================
-Licensed under the MIT License. ⓒ KAARIA DENIS MWAKI <mwakidenis.pages.dev> 2024
+Licensed under the MIT License. (c) KAARIA DENIS MWAKI <mwakidenis.pages.dev> 2024
