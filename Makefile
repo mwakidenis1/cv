@@ -6,7 +6,7 @@
 # To get started run `make`, or `make [command]` to run a specific command.    #
 ################################################################################
 # Full source & links to generated assets is at: https://github.com/mwakidenis1/cv #
-# Licensed under the MIT License, â“’ KAARIA DENIS MWAKI 2024 <mwakidenis.pages.dev>       #
+# Licensed under the MIT License, (c) KAARIA DENIS MWAKI 2024 <mwakidenis.pages.dev>       #
 ################################################################################
 
 # Specify that the targets are not files
