@@ -10,7 +10,7 @@ from colorama import init, Fore, Style
 # Initialize colorama
 init(autoreset=True)
 
-print(f"{Fore.CYAN}➡️ Starting: Generating LaTex files from Jinja templates and YAML data")
+print(f"{Fore.CYAN}>> Starting: Generating LaTex files from Jinja templates and YAML data")
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
@@ -126,39 +126,39 @@ def main():
     
     if not os.path.isfile(args.resume):
         logger.error(f"Resume file not found: {args.resume}")
-        print(f"{Fore.RED}❌ Error: Resume file not found: {args.resume}")
+        print(f"{Fore.RED}Error: Resume file not found: {args.resume}")
         return
     if not os.path.isfile(args.template):
         logger.error(f"Template file not found: {args.template}")
-        print(f"{Fore.RED}❌ Error: Template file not found: {args.template}")
+        print(f"{Fore.RED}Error: Template file not found: {args.template}")
         return
 
     try:
         resume_data = load_resume(args.resume)
     except yaml.YAMLError as e:
         logger.error(f"Error decoding YAML from {args.resume}: {e}")
-        print(f"{Fore.RED}❌ Error decoding YAML from {args.resume}: {e}")
+        print(f"{Fore.RED}Error decoding YAML from {args.resume}: {e}")
         return
     except Exception as e:
         logger.error(f"Error loading resume file {args.resume}: {e}")
-        print(f"{Fore.RED}❌ Error: {e}")
+        print(f"{Fore.RED}Error: {e}")
         return
 
     try:
         rendered_resume = render_template(args.template, resume_data)
     except Exception as e:
         logger.error(f"Error rendering template: {e}")
-        print(f"{Fore.RED}❌ Error rendering template: {e}")
+        print(f"{Fore.RED}Error rendering template: {e}")
         return
 
     try:
         with open(args.output, 'w') as output_file:
             output_file.write(rendered_resume)
         logger.info(f"Resume successfully generated at {args.output}")
-        print(f"{Fore.GREEN}✅ Success: Resume successfully generated at {args.output}")
+        print(f"{Fore.GREEN}Success: Resume successfully generated at {args.output}")
     except Exception as e:
         logger.error(f"Error writing to output file {args.output}: {e}")
-        print(f"{Fore.RED}❌ Error writing to output file {args.output}: {e}")
+        print(f"{Fore.RED}Error writing to output file {args.output}: {e}")
 
 if __name__ == '__main__':
     main()
