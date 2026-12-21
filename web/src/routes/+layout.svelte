@@ -106,7 +106,7 @@
 <div class="app">
 	<aside>
 		<div class="aside-inner">
-			<a href={base} class="no-underline"><h1>CV: Hello World!</h1></a>
+			<a href={base} class="no-underline"><h1>KAARIA DENIS MWAKI</h1></a>
 			<h2 class="job-title">Principal Engineer</h2>
 			<img class="profile-picture" width="300" src="https://github.com/mwakidenis1.png" alt="KAARIA DENIS MWAKI" />
 			<ul class="socials">
