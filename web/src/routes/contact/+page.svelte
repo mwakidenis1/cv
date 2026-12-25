@@ -32,7 +32,7 @@
 	{/if}
 	<br />
 	Or for other communication channels, see
-	<a target="_blank" href="https://mwakidenis.pages.dev/contact">mwakidenis.pages.dev/contact</a>
+	<a target="_blank" href="https://kivy.pages.dev/contact">kivy.pages.dev/contact</a>
 </p>
 <p>Thank you for stopping by, and I really hope to hear from you!</p>
 
@@ -56,7 +56,7 @@
 		and GitHub at
 		<a href="https://github.com/mwakidenis1">@mwakidenis1</a>
 		. A catalog of my recent open source apps can be found at
-		<a href="https://mwakidenis.pages.dev/#projects">mwakidenis.pages.dev/#projects</a>
+		<a href="https://kivy.pages.dev/#projects">kivy.pages.dev/#projects</a>
 	</p>
 	<p>
 		To see if I'd be a good fit for your team, you can view my <a href={base + '/ideal-role'}>ideal role</a>
