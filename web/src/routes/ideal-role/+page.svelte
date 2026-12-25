@@ -85,7 +85,7 @@
 	my
 	<a href={base + '/intro'}>intro</a>
 	page. Or if you prefer to see my past work, take a look at my published apps at
-	<a href="https://mwakidenis.pages.dev/#projects">mwakidenis.pages.dev/#projects</a>
+	<a href="https://kivy.pages.dev/#projects">kivy.pages.dev/#projects</a>
 </p>
 
 <h2>Get in Touch</h2>
