@@ -97,9 +97,9 @@
 	];
 
 	const headerLinks = [
-		{ name: 'About', url: 'https://mwakidenis.pages.dev/about' },
-		{ name: 'Projects', url: 'https://mwakidenis.pages.dev/projects' },
-		{ name: 'Contact', url: 'https://mwakidenis.pages.dev/contact' }
+		{ name: 'About', url: 'https://kivy.pages.dev/about' },
+		{ name: 'Projects', url: 'https://kivy.pages.dev/projects' },
+		{ name: 'Contact', url: 'https://kivy.pages.dev/contact' }
 	];
 </script>
 
