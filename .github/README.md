@@ -22,7 +22,7 @@ I did it this way so that I don't need to f\*\*k around with Microsoft Word or i
 > **Backstory**<br>
 > I'm just about to be made redundant 😭 (Aug '24), which I am gutted about. I've never been laid off before, and I loved my job and the people I worked with. So I'm now on the market, looking for a new role!
 >
-> I've kept my CV/resume **very** brief, in an attempt to respect the hiring manager's time. But in short, I'm an experienced, Principle-level full stack engineer with a love for quality, performance, mentoring, tech and open source. The best judge of a developer is their code, and while I cannot share what I've done professional or for private clients, I have got many open source projects on my [GitHub](https://github.com/mwakidenis1) and at [mwakidenis.pages.dev/#projects](https://mwakidenis.pages.dev/#projects).
+> I've kept my CV/resume **very** brief, in an attempt to respect the hiring manager's time. But in short, I'm an experienced, Principle-level full stack engineer with a love for quality, performance, mentoring, tech and open source. The best judge of a developer is their code, and while I cannot share what I've done professional or for private clients, I have got many open source projects on my [GitHub](https://github.com/mwakidenis1) and at [mwakidenis.pages.dev/#projects](https://kivy.pages.dev/#projects).
 
 </details>
 
@@ -175,7 +175,7 @@ No point in raising issues here. It works on my machine. Therefore I see no issu
 
 ## License
 
-> **_[mwakidenis1/CV](https://github.com/mwakidenis1/cv)** is licensed under [MIT](https://github.com/mwakidenis1/cv/blob/HEAD/LICENSE) © [KAARIA DENIS MWAKI](https://mwakidenis.pages.dev) 2024 - present._<br>
+> **_[mwakidenis1/CV](https://github.com/mwakidenis1/cv)** is licensed under [MIT](https://github.com/mwakidenis1/cv/blob/HEAD/LICENSE) © [KAARIA DENIS MWAKI](https://kivy.pages.dev) 2024 - present._<br>
 > <sup align="right">For information, see <a href="https://tldrlegal.com/license/mit-license">TLDR Legal > MIT</a></sup>
 
 <details>
